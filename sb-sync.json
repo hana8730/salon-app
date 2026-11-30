@@ -1,6 +1,7 @@
 {
-  "syncTime": "2026-11-30T04:55:40.000Z",
+  "syncTime": "2026-11-30T07:11:30.000Z",
   "reservations": [
+    {"date":"2026-11-30","time":"17:00","customerName":"山田 健司 様","reservationNo":"YH80313855","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-11-30","time":"17:30","customerName":"羽岡 美納里 様","reservationNo":"YH76587250","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-11-30","time":"18:00","customerName":"高宮 麻紀子 様","reservationNo":"YH77515076","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-11-30","time":"18:30","customerName":"大川 雄己 様","reservationNo":"BG08684030","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
@@ -23,6 +24,7 @@
     {"date":"2026-12-03","time":"18:30","customerName":"池田 由美子 様","reservationNo":"YH80221382","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-12-03","time":"19:00","customerName":"松平 優佳 様","reservationNo":"BG12354541","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-12-07","time":"17:00","customerName":"田代 大介 様","reservationNo":"BG11933419","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
+    {"date":"2026-12-07","time":"19:00","customerName":"及川 絵里 様","reservationNo":"BG12515401","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-12-08","time":"10:00","customerName":"高橋 麻子 様","reservationNo":"BG08082765","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-12-08","time":"11:00","customerName":"西村 薫 様","reservationNo":"YH80036229","stylist":"ハナ","menu":"カット＋ブロー","duration":30,"source":"salonboard"},
     {"date":"2026-12-08","time":"12:30","customerName":"宮本 絵梨香 様","reservationNo":"BG11982308","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},

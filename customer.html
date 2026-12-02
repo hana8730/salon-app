@@ -986,6 +986,9 @@ const SPECIAL_CLOSED = {
 // 特別営業日（定休日でも受付する日付 → RSBと同期）
 const SPECIAL_OPEN = {
   '2026-08-09': { open: '10:00', close: '19:30' },
+  '2027-01-01': { open: '10:00', close: '18:00' },
+  '2027-01-02': { open: '10:00', close: '18:00' },
+  '2027-01-03': { open: '10:00', close: '18:00' },
 };
 function getBusinessHours(ds) {
   if (SPECIAL_CLOSED[ds]) return null;

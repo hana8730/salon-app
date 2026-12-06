@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-06T09:49:06.710Z",
+  "updatedAt": "2026-12-06T10:13:57.017Z",
+  "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
     {
-      "name": "森田愛菜",
-      "phone": "08025358376",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
+      "name": "松平 優佳",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-12-03",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
       "nextReservation": null
     },
     {
-      "name": "池田由美子",
+      "name": "池田 由美子",
       "phone": "09011133113",
       "totalVisits": 1,
       "visitsPastYear": 1,
@@ -20,25 +21,46 @@
       "nextReservation": null
     },
     {
-      "name": "織田よしみ",
-      "phone": "09082609220",
+      "name": "小宮 良太",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
+      "lastVisitDate": "2026-12-03",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": null
+    },
+    {
+      "name": "森田愛菜 森田愛菜",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-12-03",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "森田恭代",
-      "phone": "09081046857",
+      "name": "菊池 紗栄子",
+      "phone": "",
       "totalVisits": 3,
       "visitsPastYear": 3,
-      "lastVisitDate": "2026-12-02",
-      "lastVisitMenu": "カット＋シャンプー",
+      "lastVisitDate": "2026-12-03",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": {
+        "date": "2026-12-15",
+        "time": "10:30"
+      }
+    },
+    {
+      "name": "織田 よしみ",
+      "phone": "09082609220",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-12-03",
+      "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "元吉美音",
+      "name": "元吉 美音",
       "phone": "09044570229",
       "totalVisits": 1,
       "visitsPastYear": 1,
@@ -47,76 +69,52 @@
       "nextReservation": null
     },
     {
-      "name": "友渕まどか",
-      "phone": "09049318170",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
-      "lastVisitDate": "2026-12-01",
-      "lastVisitMenu": "シルエットカット",
+      "name": "岡田 香菜",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-12-02",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
     },
     {
-      "name": "渋谷芳枝",
-      "phone": "09039186486",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
-      "lastVisitDate": "2026-12-01",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "靍岡玲子",
-      "phone": "09034366111",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
-      "lastVisitDate": "2026-12-01",
-      "lastVisitMenu": "カット＋シャンプー",
-      "nextReservation": null
-    },
-    {
-      "name": "松田ひかり",
-      "phone": "09040063914",
-      "totalVisits": 5,
-      "visitsPastYear": 5,
-      "lastVisitDate": "2026-12-01",
-      "lastVisitMenu": "リタッチのみ",
-      "nextReservation": {
-        "date": "2026-12-22",
-        "time": "15:30"
-      }
-    },
-    {
-      "name": "中山陽介",
-      "phone": "08010910686",
+      "name": "鶴岡 玲子",
+      "phone": "",
       "totalVisits": 6,
       "visitsPastYear": 6,
-      "lastVisitDate": "2026-12-01",
+      "lastVisitDate": "2026-12-02",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ツルオカ",
+      "phone": "",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
+      "lastVisitDate": "2026-12-02",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "森田 恭代",
+      "phone": "09081046857",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-12-02",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "岡部陽子",
-      "phone": "09072205798",
-      "totalVisits": 5,
-      "visitsPastYear": 5,
-      "lastVisitDate": "2026-12-01",
-      "lastVisitMenu": "カットカラー",
-      "nextReservation": {
-        "date": "2026-12-29",
-        "time": "13:00"
-      }
-    },
-    {
-      "name": "栢富美",
-      "phone": "09044115173",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
-      "lastVisitDate": "2026-12-01",
-      "lastVisitMenu": "カットカラー",
+      "name": "宮本 絵梨香",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-12-02",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
       "nextReservation": null
     },
     {
-      "name": "松井大輔",
+      "name": "松井 大輔",
       "phone": "09037296207",
       "totalVisits": 2,
       "visitsPastYear": 2,
@@ -125,8 +123,17 @@
       "nextReservation": null
     },
     {
-      "name": "渡邉珠実",
-      "phone": "09021287067",
+      "name": "中山 陽介",
+      "phone": "08010910686",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
+      "lastVisitDate": "2026-12-01",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "チン シ",
+      "phone": "07076618908",
       "totalVisits": 2,
       "visitsPastYear": 2,
       "lastVisitDate": "2026-12-01",
@@ -134,17 +141,53 @@
       "nextReservation": null
     },
     {
-      "name": "児山美穂",
-      "phone": "09021587982",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
+      "name": "岡部 陽子",
+      "phone": "09072205798",
+      "totalVisits": 6,
+      "visitsPastYear": 6,
       "lastVisitDate": "2026-12-01",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "河内レイ子",
+      "name": "河内 レイ子",
       "phone": "08055328810",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-12-01",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "友渕まどか 友渕まどか",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-12-01",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "栢 富美",
+      "phone": "09044115173",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-12-01",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "渡邉 珠実",
+      "phone": "09021287067",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-12-01",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "渋谷芳枝 渋谷芳枝",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-12-01",
@@ -152,25 +195,16 @@
       "nextReservation": null
     },
     {
-      "name": "チンシ",
-      "phone": "07076618908",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
+      "name": "松田 ひかり",
+      "phone": "09040063914",
+      "totalVisits": 8,
+      "visitsPastYear": 8,
       "lastVisitDate": "2026-12-01",
-      "lastVisitMenu": "カット＋シャンプー",
-      "nextReservation": null
-    },
-    {
-      "name": "羽岡美納里",
-      "phone": "09060039648",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
-      "lastVisitDate": "2026-11-30",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "長谷川ななか",
+      "name": "長谷川 ななか",
       "phone": "08042038898",
       "totalVisits": 2,
       "visitsPastYear": 2,
@@ -179,8 +213,26 @@
       "nextReservation": null
     },
     {
-      "name": "高宮麻紀子",
+      "name": "大川 雄己",
+      "phone": "",
+      "totalVisits": 5,
+      "visitsPastYear": 5,
+      "lastVisitDate": "2026-11-30",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "高宮 麻紀子",
       "phone": "09094257570",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
+      "lastVisitDate": "2026-11-30",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "羽岡 美納里",
+      "phone": "09060039648",
       "totalVisits": 3,
       "visitsPastYear": 3,
       "lastVisitDate": "2026-11-30",
@@ -188,46 +240,43 @@
       "nextReservation": null
     },
     {
-      "name": "山田健司",
+      "name": "山田 健司",
       "phone": "09096817572",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-11-30",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "小林ひとみ",
+      "name": "岩田 美苗",
+      "phone": "08080220331",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-11-26",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "酒井 瞳",
+      "phone": "",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-11-26",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "小林 ひとみ",
       "phone": "08065290432",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
+      "totalVisits": 7,
+      "visitsPastYear": 7,
       "lastVisitDate": "2026-11-26",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "岩田美苗",
-      "phone": "08080220331",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-11-26",
-      "lastVisitMenu": "髪質改善",
-      "nextReservation": null
-    },
-    {
-      "name": "前田安寿華",
-      "phone": "09051183589",
-      "totalVisits": 5,
-      "visitsPastYear": 5,
-      "lastVisitDate": "2026-11-25",
-      "lastVisitMenu": "カットカラー",
-      "nextReservation": {
-        "date": "2026-12-22",
-        "time": "10:00"
-      }
-    },
-    {
-      "name": "高梨美奈子",
+      "name": "高梨 美奈子",
       "phone": "0902671929",
       "totalVisits": 3,
       "visitsPastYear": 3,
@@ -236,17 +285,89 @@
       "nextReservation": null
     },
     {
-      "name": "村上曜子",
+      "name": "村上 曜子",
       "phone": "09010429948",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
+      "totalVisits": 3,
+      "visitsPastYear": 3,
       "lastVisitDate": "2026-11-25",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "石川佑介",
+      "name": "海寳 多可子",
+      "phone": "",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
+      "lastVisitDate": "2026-11-25",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "前田 安寿華",
+      "phone": "09051183589",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
+      "lastVisitDate": "2026-11-25",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "齋藤 達也",
+      "phone": "09066649890",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-24",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "大川 亜希子",
+      "phone": "",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
+      "lastVisitDate": "2026-11-24",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "甲斐 妙子",
+      "phone": "09080192319",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-11-24",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "石川 佑介",
       "phone": "08055218065",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-24",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "高田 緑",
+      "phone": "08095389389",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-11-24",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "田中 彰子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-24",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "柳平 倖希",
+      "phone": "07084906571",
       "totalVisits": 5,
       "visitsPastYear": 5,
       "lastVisitDate": "2026-11-24",
@@ -254,25 +375,16 @@
       "nextReservation": null
     },
     {
-      "name": "寺島美栄",
-      "phone": "09080211002",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
+      "name": "大野 悦子",
+      "phone": "09017774900",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-11-24",
-      "lastVisitMenu": "カットカラー",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "高田緑",
-      "phone": "08095389389",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-11-24",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "山本妙子",
+      "name": "山本 妙子",
       "phone": "07091248756",
       "totalVisits": 4,
       "visitsPastYear": 4,
@@ -284,7 +396,7 @@
       }
     },
     {
-      "name": "的場茂子",
+      "name": "的場 茂子",
       "phone": "09067373534",
       "totalVisits": 2,
       "visitsPastYear": 2,
@@ -293,37 +405,34 @@
       "nextReservation": null
     },
     {
-      "name": "齋藤達也",
-      "phone": "09066649890",
+      "name": "金 陽希",
+      "phone": "",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-11-24",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "寺島 美栄",
+      "phone": "09080211002",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
+      "lastVisitDate": "2026-11-24",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "文 明姫",
+      "phone": "",
       "totalVisits": 2,
       "visitsPastYear": 2,
       "lastVisitDate": "2026-11-24",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
       "nextReservation": null
     },
     {
-      "name": "甲斐妙子",
-      "phone": "09080192319",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-11-24",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-22",
-        "time": "18:00"
-      }
-    },
-    {
-      "name": "大野悦子",
-      "phone": "09017774900",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-11-24",
-      "lastVisitMenu": "カットカラー",
-      "nextReservation": null
-    },
-    {
-      "name": "野坂美里",
+      "name": "野坂 美里",
       "phone": "08080107410",
       "totalVisits": 1,
       "visitsPastYear": 1,
@@ -332,71 +441,161 @@
       "nextReservation": null
     },
     {
-      "name": "伊知地香子",
+      "name": "近藤 和代",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-24",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "吉沢 大輔",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-24",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": null
+    },
+    {
+      "name": "前川 節子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-24",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【人気No.2】シルエットカット＋ブローアレンジ 3300円→2100円",
+      "nextReservation": null
+    },
+    {
+      "name": "大野 海翔",
+      "phone": "+818041683334",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-11-23",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "福田 芙憂",
+      "phone": "09095637482",
+      "totalVisits": 5,
+      "visitsPastYear": 5,
+      "lastVisitDate": "2026-11-23",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "早川 裕美",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-11-23",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)四柱推命であなたを占います",
+      "nextReservation": null
+    },
+    {
+      "name": "伊知地 香子",
       "phone": "08054331215",
       "totalVisits": 3,
       "visitsPastYear": 3,
       "lastVisitDate": "2026-11-23",
-      "lastVisitMenu": "カットカラー",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "福田芙憂",
-      "phone": "09095637482",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
-      "lastVisitDate": "2026-11-23",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "大野海翔",
-      "phone": "08041683334",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-11-23",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "ミナミコウノスケ",
+      "name": "ミナミ コウノスケ",
       "phone": "09039182106",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
+      "totalVisits": 1,
+      "visitsPastYear": 1,
       "lastVisitDate": "2026-11-19",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "一朋子",
-      "phone": "09011944341",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
+      "name": "望月 智子",
+      "phone": "",
+      "totalVisits": 6,
+      "visitsPastYear": 6,
+      "lastVisitDate": "2026-11-19",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "ミナミ タマキ",
+      "phone": "09039182106",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-11-19",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "月原 玲依奈",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-19",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【前髪カット】バングスカット1000円→500円",
+      "nextReservation": null
+    },
+    {
+      "name": "澤野 陽子",
+      "phone": "07064307036",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-11-19",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "サトウ エリカ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-19",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "李 英宏",
+      "phone": "",
+      "totalVisits": 5,
+      "visitsPastYear": 5,
+      "lastVisitDate": "2026-11-18",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "一 朋子",
+      "phone": "+819011944341",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
       "lastVisitDate": "2026-11-18",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "師水佑実子",
-      "phone": "09093638243",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
+      "name": "澤口 茉礼",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
       "lastVisitDate": "2026-11-18",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
       "nextReservation": null
     },
     {
-      "name": "大山みやび",
-      "phone": "08031271712",
+      "name": "吉田 由美子",
+      "phone": "",
       "totalVisits": 5,
       "visitsPastYear": 5,
       "lastVisitDate": "2026-11-17",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
       "nextReservation": null
     },
     {
-      "name": "安藤葉子",
-      "phone": "08065938245",
+      "name": "山田 瑞穂",
+      "phone": "08058630755",
       "totalVisits": 3,
       "visitsPastYear": 3,
       "lastVisitDate": "2026-11-17",
@@ -404,28 +603,37 @@
       "nextReservation": null
     },
     {
-      "name": "長谷川真",
-      "phone": "08050678229",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
+      "name": "小川 久実子",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-11-17",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
       "nextReservation": null
     },
     {
-      "name": "中山元延",
-      "phone": "09040938789",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-11-17",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "平石愛子",
-      "phone": "+819023174489",
+      "name": "山田 虎之介",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-17",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "荒木 美奈子",
+      "phone": "08011379672",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-11-17",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "平石 愛子",
+      "phone": "+819023174489",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-11-17",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": {
@@ -434,34 +642,112 @@
       }
     },
     {
-      "name": "荒木美奈子",
-      "phone": "08011379672",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-11-17",
-      "lastVisitMenu": "髪質改善",
-      "nextReservation": null
-    },
-    {
-      "name": "山田瑞穂",
-      "phone": "08058630755",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
+      "name": "安藤 葉子",
+      "phone": "08065938245",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-11-17",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "笠井智恵",
+      "name": "アサディ 明子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-17",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "高内 京子",
+      "phone": "09029180256",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-17",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": {
+        "date": "2026-12-22",
+        "time": "14:00"
+      }
+    },
+    {
+      "name": "中山 元延",
+      "phone": "09040938789",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-11-17",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "笠井 智恵",
       "phone": "09085675030",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
+      "totalVisits": 3,
+      "visitsPastYear": 3,
       "lastVisitDate": "2026-11-17",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "福村衛",
+      "name": "大山 みやび",
+      "phone": "08031271712",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-11-17",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "越後谷 英里",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-17",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "長谷川 真",
+      "phone": "08050678229",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-11-17",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "前川 優子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-17",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)シングルカラーミディアムシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "増田 麻知子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-17",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "國分 加奈",
+      "phone": "08020226200",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-11-05",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "19:00"
+      }
+    },
+    {
+      "name": "福村 衛",
       "phone": "08051874599",
       "totalVisits": 3,
       "visitsPastYear": 3,
@@ -470,53 +756,89 @@
       "nextReservation": null
     },
     {
-      "name": "國分加奈",
-      "phone": "08020226200",
+      "name": "井上 祐実",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-11-05",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "19:00"
-      }
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
     },
     {
-      "name": "デン",
-      "phone": "08030561236",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
+      "name": "おがわ あやな",
+      "phone": "08066149149",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
       "lastVisitDate": "2026-11-04",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "中村幸子",
-      "phone": "09052148631",
+      "name": "松元里美 松元里美",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-04",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "アヤ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-04",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "長橋 朋美",
+      "phone": "08033040843",
       "totalVisits": 4,
       "visitsPastYear": 4,
       "lastVisitDate": "2026-11-03",
-      "lastVisitMenu": "カットカラー",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "12:00"
-      }
+      "lastVisitMenu": "-",
+      "nextReservation": null
     },
     {
-      "name": "前田高志",
-      "phone": "0369132015",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
+      "name": "小松 真美子",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-11-03",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "フクハラ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-11-03",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "菅谷虎太郎 菅谷虎太郎",
+      "phone": "",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
       "lastVisitDate": "2026-11-03",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-22",
-        "time": "12:00"
-      }
+      "nextReservation": null
     },
     {
-      "name": "おがわあやな",
-      "phone": "08066149149",
+      "name": "栗田 和恵",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-03",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "前田 前田",
+      "phone": "",
       "totalVisits": 2,
       "visitsPastYear": 2,
       "lastVisitDate": "2026-11-03",
@@ -524,28 +846,25 @@
       "nextReservation": null
     },
     {
-      "name": "長橋朋美",
-      "phone": "08033040843",
+      "name": "中村 幸子",
+      "phone": "09052148631",
       "totalVisits": 3,
       "visitsPastYear": 3,
       "lastVisitDate": "2026-11-03",
-      "lastVisitMenu": "リタッチのみ",
-      "nextReservation": {
-        "date": "2026-12-15",
-        "time": "12:00"
-      }
-    },
-    {
-      "name": "菅谷虎太郎",
-      "phone": "09064814410",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-11-03",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "奥村李奈",
+      "name": "福司 なおみ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-03",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "奥村 李奈",
       "phone": "09072846830",
       "totalVisits": 2,
       "visitsPastYear": 2,
@@ -554,8 +873,8 @@
       "nextReservation": null
     },
     {
-      "name": "宗はるみ",
-      "phone": "09060040017",
+      "name": "宗はるみ 宗はるみ",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-11-03",
@@ -563,17 +882,17 @@
       "nextReservation": null
     },
     {
-      "name": "近藤理与子",
-      "phone": "08065914561",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-11-03",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "坂本利恵",
+      "name": "坂本 利恵",
       "phone": "07010061832",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-11-03",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "近藤理与子 近藤理与子",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-11-03",
@@ -581,38 +900,53 @@
       "nextReservation": null
     },
     {
-      "name": "菅谷咲来",
-      "phone": "09047242261",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
+      "name": "石井 也大",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-02",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": null
+    },
+    {
+      "name": "相田 麻紀",
+      "phone": "",
+      "totalVisits": 6,
+      "visitsPastYear": 6,
       "lastVisitDate": "2026-11-02",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "熊谷頼毅",
-      "phone": "09061554558",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
-      "lastVisitDate": "2026-10-29",
-      "lastVisitMenu": "カットカラー",
+      "name": "澤口 友紀",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-11-02",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
     },
     {
-      "name": "東條香",
-      "phone": "09084403224",
+      "name": "菅谷咲来 菅谷咲来",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
-      "lastVisitDate": "2026-10-29",
-      "lastVisitMenu": "カット＋ブロー",
-      "nextReservation": {
-        "date": "2026-12-29",
-        "time": "11:00"
-      }
+      "lastVisitDate": "2026-11-02",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
     },
     {
-      "name": "藤倉延江",
-      "phone": "09024483791",
+      "name": "熊谷頼毅 熊谷頼毅",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-29",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "藤倉延江 藤倉延江",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-10-29",
@@ -620,8 +954,44 @@
       "nextReservation": null
     },
     {
-      "name": "中島博之",
-      "phone": "08056448963",
+      "name": "中島博之 中島博之",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-28",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "松原理恵 松原理恵",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-28",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "山木 千穂",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-28",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "野村 空",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-28",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "渡邉 玲美",
+      "phone": "",
       "totalVisits": 2,
       "visitsPastYear": 2,
       "lastVisitDate": "2026-10-28",
@@ -629,28 +999,22 @@
       "nextReservation": null
     },
     {
-      "name": "松原理恵",
-      "phone": "0335579475",
+      "name": "飯沼力哉 飯沼力哉",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
-      "lastVisitDate": "2026-10-28",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "松元菜々絵",
-      "phone": "07066710904",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
       "lastVisitDate": "2026-10-27",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-07",
+        "time": "18:30"
+      }
     },
     {
-      "name": "大石浩代",
-      "phone": "09055488646",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
+      "name": "大石浩代 大石浩代",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-10-27",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": {
@@ -659,34 +1023,16 @@
       }
     },
     {
-      "name": "山内里美",
-      "phone": "09071991672",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
+      "name": "近藤 美華",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
       "lastVisitDate": "2026-10-27",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
     },
     {
-      "name": "飯沼力哉",
-      "phone": "09093270634",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-10-27",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "佐野",
-      "phone": "09047690670",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
-      "lastVisitDate": "2026-10-27",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "田中明子",
+      "name": "田中 明子",
       "phone": "08033402747",
       "totalVisits": 2,
       "visitsPastYear": 2,
@@ -695,16 +1041,16 @@
       "nextReservation": null
     },
     {
-      "name": "山中洋子",
-      "phone": "09067420670",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
+      "name": "佐野 佐野",
+      "phone": "",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
       "lastVisitDate": "2026-10-27",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "関裕紀子",
+      "name": "関 裕紀子",
       "phone": "08011409051",
       "totalVisits": 1,
       "visitsPastYear": 1,
@@ -713,56 +1059,125 @@
       "nextReservation": null
     },
     {
-      "name": "町田雅代",
-      "phone": "08065295686",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-10-26",
-      "lastVisitMenu": "カットカラー",
-      "nextReservation": null
-    },
-    {
-      "name": "井上智保子",
-      "phone": "+819035323767",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-10-26",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "朝倉由紀子",
-      "phone": "08061815013",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-10-26",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "MikiAkatsu",
-      "phone": "09071976299",
+      "name": "井上 菜々恵",
+      "phone": "",
       "totalVisits": 3,
       "visitsPastYear": 3,
-      "lastVisitDate": "2026-10-22",
+      "lastVisitDate": "2026-10-27",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "新井 幸代",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-27",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "松元菜々絵 松元菜々絵",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-27",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "井上勝久",
-      "phone": "08044351814",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-10-22",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-10",
-        "time": "18:00"
-      }
+      "name": "ヤマウチ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-27",
+      "lastVisitMenu": "-",
+      "nextReservation": null
     },
     {
-      "name": "佐々木慶介",
-      "phone": "08041472109",
+      "name": "石川佑介 石川佑介",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-27",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "宮本 博美",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-27",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)シングルカラーミディアムシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "森 佳世",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-27",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "朝倉由紀子 朝倉由紀子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-26",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "井上智保子 井上智保子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-26",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "マチダ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-26",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "飯田 定雄",
+      "phone": "08077323581",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-26",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": null
+    },
+    {
+      "name": "岩崎 弥生",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-22",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "橋本 英明",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-22",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "中山陽介 中山陽介",
+      "phone": "",
       "totalVisits": 2,
       "visitsPastYear": 2,
       "lastVisitDate": "2026-10-22",
@@ -770,8 +1185,17 @@
       "nextReservation": null
     },
     {
-      "name": "鷹野敦子",
-      "phone": "07040707746",
+      "name": "佐々木慶介 佐々木慶介",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-22",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "井上勝久 井上勝久",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-10-22",
@@ -779,34 +1203,43 @@
       "nextReservation": null
     },
     {
-      "name": "根岸歩",
-      "phone": "09035358592",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
-      "lastVisitDate": "2026-10-21",
+      "name": "鷹野敦子 鷹野敦子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-22",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "飯利彩香",
+      "name": "師水 佑実子",
+      "phone": "09093638243",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-22",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "飯利 彩香",
       "phone": "07026664509",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-10-21",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "吉野生枝",
-      "phone": "09017002450",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
+      "name": "津山 理恵",
+      "phone": "",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
       "lastVisitDate": "2026-10-21",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
       "nextReservation": null
     },
     {
-      "name": "新村彩",
+      "name": "新村 彩",
       "phone": "07055961166",
       "totalVisits": 1,
       "visitsPastYear": 1,
@@ -815,61 +1248,214 @@
       "nextReservation": null
     },
     {
-      "name": "水谷祐介",
-      "phone": "08016150448",
+      "name": "吉野 生枝",
+      "phone": "09017002450",
       "totalVisits": 2,
       "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-21",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "根岸 歩",
+      "phone": "09035358592",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-21",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "岩見 咲良",
+      "phone": "",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-10-20",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "水谷祐介 水谷祐介",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
       "lastVisitDate": "2026-10-20",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "保坂明美",
+      "name": "保坂 明美",
       "phone": "09017693244",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-10-20",
-      "lastVisitMenu": "カット＋デジタルパーマ",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "小川希",
-      "phone": "07083323733",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
-      "lastVisitDate": "2026-10-19",
+      "name": "アサノ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-20",
+      "lastVisitMenu": "-",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "13:00"
+      }
+    },
+    {
+      "name": "吉村 ひとみ",
+      "phone": "",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-10-20",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "スワ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-20",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "西貝 彩",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-20",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "鷹野 敦子",
+      "phone": "07040707746",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-10-20",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "池田美香",
+      "name": "川西 香代子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-20",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【約９０分で完成】シルエットカット＋リタッチ",
+      "nextReservation": null
+    },
+    {
+      "name": "池田 美香",
       "phone": "+819091335883",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
+      "totalVisits": 3,
+      "visitsPastYear": 3,
       "lastVisitDate": "2026-10-19",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "工藤薫子",
+      "name": "工藤 薫子",
       "phone": "08033182140",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-10-19",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "元生きよこ",
+      "name": "篠田 拓治",
+      "phone": "09063022788",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-19",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": {
+        "date": "2026-12-10",
+        "time": "19:00"
+      }
+    },
+    {
+      "name": "岩崎 恵美",
+      "phone": "",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-10-15",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "及川 幸代",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-15",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "山下 育美",
+      "phone": "09053146714",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-15",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "元生 きよこ",
       "phone": "09088173224",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-10-15",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "森志保",
+      "name": "鷹尾 友璃恵",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-15",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "若松 久子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-14",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": {
+        "date": "2026-12-16",
+        "time": "19:00"
+      }
+    },
+    {
+      "name": "田中 ひとみ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-14",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "ノジマ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-14",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "森 志保",
       "phone": "09040485144",
       "totalVisits": 4,
       "visitsPastYear": 4,
@@ -878,61 +1464,34 @@
       "nextReservation": null
     },
     {
-      "name": "島野広子",
-      "phone": "08050668551",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-10-14",
-      "lastVisitMenu": "カットカラー",
-      "nextReservation": {
-        "date": "2026-12-09",
-        "time": "17:00"
-      }
-    },
-    {
-      "name": "山本千春",
-      "phone": "08053545912",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-10-13",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "澤野陽子",
-      "phone": "07064307036",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-10-13",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "12:30"
-      }
-    },
-    {
-      "name": "平田喜代美",
-      "phone": "09055162012",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-10-13",
-      "lastVisitMenu": "カットカラー",
-      "nextReservation": null
-    },
-    {
-      "name": "正冨良枝",
+      "name": "正冨 良枝",
       "phone": "09049459960",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-13",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "西 彩佳",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-10-13",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-17",
-        "time": "18:00"
-      }
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
     },
     {
-      "name": "山口玲子",
+      "name": "遠山 紀子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-13",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "山口 玲子",
       "phone": "08068625915",
       "totalVisits": 1,
       "visitsPastYear": 1,
@@ -941,7 +1500,67 @@
       "nextReservation": null
     },
     {
-      "name": "渡邉吉見乃",
+      "name": "三上 繭子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-13",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "高橋 麻子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-13",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "10:00"
+      }
+    },
+    {
+      "name": "山本 千春",
+      "phone": "08053545912",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-10-13",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "平田 喜代美",
+      "phone": "09055162012",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-10-13",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "田代 大介",
+      "phone": "",
+      "totalVisits": 5,
+      "visitsPastYear": 5,
+      "lastVisitDate": "2026-10-12",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": {
+        "date": "2026-12-07",
+        "time": "17:00"
+      }
+    },
+    {
+      "name": "由利 亜依子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-12",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "渡邉 吉見乃",
       "phone": "09012086732",
       "totalVisits": 3,
       "visitsPastYear": 3,
@@ -950,46 +1569,118 @@
       "nextReservation": null
     },
     {
-      "name": "柳平倖希",
-      "phone": "07084906571",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
+      "name": "ミカ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-10-12",
+      "lastVisitMenu": "-",
+      "nextReservation": {
+        "date": "2026-12-30",
+        "time": "18:00"
+      }
+    },
+    {
+      "name": "モリ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-08",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "佐藤 香澄",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-07",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "西島 日那",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-07",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "小林 えり",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-07",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "岸田 真由子",
+      "phone": "09086360857",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-07",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "下田信雄",
-      "phone": "08048744225",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
+      "name": "岡田 えり",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
       "lastVisitDate": "2026-10-06",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【前髪カット】バングスカット1000円→500円",
       "nextReservation": null
     },
     {
-      "name": "釣賀江梨子",
+      "name": "釣賀 江梨子",
       "phone": "09022808570",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-10-06",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "蓮見晶子",
-      "phone": "08040774334",
       "totalVisits": 2,
       "visitsPastYear": 2,
       "lastVisitDate": "2026-10-06",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-22",
-        "time": "13:00"
-      }
+      "nextReservation": null
     },
     {
-      "name": "長棹美雪",
+      "name": "下田 信雄",
+      "phone": "+818048744225",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-06",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "児山 美穂",
+      "phone": "09021587982",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-10-06",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "赤羽 奏",
+      "phone": "09091484088",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-10-06",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "カゼマツリ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-06",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "長棹 美雪",
       "phone": "09080514797",
       "totalVisits": 2,
       "visitsPastYear": 2,
@@ -998,49 +1689,94 @@
       "nextReservation": null
     },
     {
-      "name": "大場一美",
+      "name": "小谷野 淑子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-06",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "湯澤 美芽",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-06",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【人気No.2】シルエットカット＋ブローアレンジ 3300円→2100円",
+      "nextReservation": null
+    },
+    {
+      "name": "蓮見 晶子",
+      "phone": "08040774334",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-06",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "大場 一美",
       "phone": "09060462877",
       "totalVisits": 2,
       "visitsPastYear": 2,
       "lastVisitDate": "2026-10-06",
-      "lastVisitMenu": "カットカラー",
+      "lastVisitMenu": "シルエットカット",
       "nextReservation": {
         "date": "2026-12-15",
         "time": "15:30"
       }
     },
     {
-      "name": "赤羽奏",
-      "phone": "09091484088",
+      "name": "佐野 麻子",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-06",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "渋谷 芳枝",
+      "phone": "09039186486",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-10-06",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "児山美穂",
-      "phone": "09021584682",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-10-06",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "岡嶋恭代",
-      "phone": "07012783446",
+      "name": "松川 真澄",
+      "phone": "",
       "totalVisits": 3,
       "visitsPastYear": 3,
       "lastVisitDate": "2026-10-05",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
       "nextReservation": {
         "date": "2026-12-15",
-        "time": "14:00"
+        "time": "18:00"
       }
     },
     {
-      "name": "近藤由美",
+      "name": "高階 まみ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-05",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "アキコ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-05",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "近藤 由美",
       "phone": "09074566963",
       "totalVisits": 2,
       "visitsPastYear": 2,
@@ -1049,7 +1785,7 @@
       "nextReservation": null
     },
     {
-      "name": "福原千佳",
+      "name": "福原 千佳",
       "phone": "09054966071",
       "totalVisits": 2,
       "visitsPastYear": 2,
@@ -1058,40 +1794,121 @@
       "nextReservation": null
     },
     {
-      "name": "守田有里",
+      "name": "守田 有里",
       "phone": "09081059174",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-10-01",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "坂元 真希子",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-10-01",
-      "lastVisitMenu": "カットカラー",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)シルエットカット＋ブロードライ",
       "nextReservation": null
     },
     {
-      "name": "福留愛弓",
-      "phone": "09072136463",
+      "name": "柳瀬 真奈",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
-      "lastVisitDate": "2026-09-29",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitDate": "2026-09-30",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "渡部 日登美",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-30",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "大友 藍",
+      "phone": "09098319810",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-30",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
       "nextReservation": {
-        "date": "2026-12-08",
-        "time": "10:30"
+        "date": "2026-12-29",
+        "time": "12:00"
       }
     },
     {
-      "name": "濱田麻衣子",
-      "phone": "09055115656",
+      "name": "佐藤 恵美",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-29",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "熊谷 頼毅",
+      "phone": "09061554558",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-09-29",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "清水喜代香",
-      "phone": "08035056645",
+      "name": "マエダアスカ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-29",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "マエダ",
+      "phone": "",
       "totalVisits": 2,
       "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-29",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ホリュウ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-29",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "保坂 亜美",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-29",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "福留 愛弓",
+      "phone": "09072136463",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-09-29",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "清水 喜代香",
+      "phone": "08035056645",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
       "lastVisitDate": "2026-09-28",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": {
@@ -1100,17 +1917,65 @@
       }
     },
     {
-      "name": "中島恵",
+      "name": "中島 恵",
       "phone": "09069438641",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
+      "totalVisits": 2,
+      "visitsPastYear": 2,
       "lastVisitDate": "2026-09-28",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "内野賀子",
-      "phone": "09035281371",
+      "name": "森田 愛菜",
+      "phone": "08025358376",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-09-28",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "i猪俣 秀美",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-28",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "中山 薫",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-28",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "東條 香",
+      "phone": "09084403224",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-24",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": {
+        "date": "2026-12-29",
+        "time": "11:00"
+      }
+    },
+    {
+      "name": "阿部 由紀",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-23",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)リタッチカラーシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "内野賀子 内野賀子",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-09-23",
@@ -1118,35 +1983,173 @@
       "nextReservation": null
     },
     {
-      "name": "青山紀美子",
-      "phone": "09060346680",
+      "name": "中野 真賀和",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-09-22",
-      "lastVisitMenu": "髪質改善",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
     },
     {
-      "name": "おおぬきちえ",
-      "phone": "09091016924",
+      "name": "村上 朋子",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
-      "lastVisitDate": "2026-09-21",
+      "lastVisitDate": "2026-09-22",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "インホン",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-22",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "山本妙子 山本妙子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-22",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "中島亮太",
-      "phone": "09055897620",
+      "name": "青山紀美子 青山紀美子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-22",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "吉田 和代",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-22",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "高梨美奈子 高梨美奈子",
+      "phone": "",
       "totalVisits": 2,
       "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-22",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "栢富美 栢富美",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-22",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "内田 光侶",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-21",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": null
+    },
+    {
+      "name": "ジョン スミン",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-21",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "赤尾 剛",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-21",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": null
+    },
+    {
+      "name": "神谷 礼子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-21",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "蓮沼 美和",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-21",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "菊 地",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-17",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "中島亮太 中島亮太",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
       "lastVisitDate": "2026-09-17",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "國分加奈",
-      "phone": "08020256200",
+      "name": "ナチ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-17",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "山中 洋子",
+      "phone": "09067420670",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-17",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "岡部陽子 岡部陽子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-17",
+      "lastVisitMenu": "-",
+      "nextReservation": {
+        "date": "2026-12-29",
+        "time": "13:00"
+      }
+    },
+    {
+      "name": "國分加奈 國分加奈",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-09-15",
@@ -1154,360 +2157,1569 @@
       "nextReservation": null
     },
     {
-      "name": "きみこ",
-      "phone": "08051701272",
+      "name": "江口 理恵",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "倉橋 昌美",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)四柱推命であなたを占いますシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "田中明子 田中明子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "大森 ゆみ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "大杉 まや",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "16:00"
+      }
+    },
+    {
+      "name": "今泉 知子",
+      "phone": "",
       "totalVisits": 3,
       "visitsPastYear": 3,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "富澤 萌",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "ミヤビ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "高田緑 高田緑",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "大山みやび 大山みやび",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "荻 珠江",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)女性限定！デジタルパーマ＋シルエットカット15000円→9800円",
+      "nextReservation": null
+    },
+    {
+      "name": "中村幸子 中村幸子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "12:00"
+      }
+    },
+    {
+      "name": "中山元延 中山元延",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-15",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "齋藤 齋藤",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-03",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "サイトウ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-03",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ユウマ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-03",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "森志保 森志保",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-03",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "戸塚 彩雪",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-02",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "石橋 美里",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-02",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "大野海翔 大野海翔",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-02",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "安藤葉子 安藤葉子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-02",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "前田 高志",
+      "phone": "0369132015",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-02",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": {
+        "date": "2026-12-22",
+        "time": "12:00"
+      }
+    },
+    {
+      "name": "渡 柚果",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-01",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "きみこ きみこ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
       "lastVisitDate": "2026-09-01",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "岡本紀子",
-      "phone": "09025521331",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-08-18",
-      "lastVisitMenu": "カット＋パーマ",
+      "name": "ナカムラ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-01",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "正冨良枝",
-      "phone": "090494599600",
+      "name": "清水喜代香 清水喜代香",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
-      "lastVisitDate": "2026-08-12",
+      "lastVisitDate": "2026-09-01",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
     },
     {
-      "name": "西澤亮子",
+      "name": "赤津未来 赤津未来",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-01",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "松田ひかり 松田ひかり",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-01",
+      "lastVisitMenu": "-",
+      "nextReservation": {
+        "date": "2026-12-22",
+        "time": "15:30"
+      }
+    },
+    {
+      "name": "澤野陽子 澤野陽子",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-09-01",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "12:30"
+      }
+    },
+    {
+      "name": "原田 康世",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-01",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "川村 香代子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-01",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "宗 はるみ",
+      "phone": "09060040017",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-01",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "前田安寿華 前田安寿華",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-09-01",
+      "lastVisitMenu": "-",
+      "nextReservation": {
+        "date": "2026-12-22",
+        "time": "10:00"
+      }
+    },
+    {
+      "name": "千葉 加奈子",
+      "phone": "08051764045",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
+      "lastVisitDate": "2026-09-01",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "ミナミタマキ ミナミタマキ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-31",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "島野広子 島野広子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-31",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "島野 広子",
+      "phone": "08050668551",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-08-26",
+      "lastVisitMenu": "-",
+      "nextReservation": {
+        "date": "2026-12-09",
+        "time": "17:00"
+      }
+    },
+    {
+      "name": "モリタ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-25",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "赤羽 美紘",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-25",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "福田",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-25",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "神谷 千絵",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-25",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "ニシムラ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-25",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "カット",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-25",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "大西 美早紀",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-25",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "田中 陽子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-24",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "及川 絵里",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-20",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": {
+        "date": "2026-12-07",
+        "time": "19:00"
+      }
+    },
+    {
+      "name": "サノ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-08-20",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "吉村 央子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-20",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)シングルカラーミディアムシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "宮島 智美",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-19",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【前髪カット】バングスカット1000円→500円",
+      "nextReservation": null
+    },
+    {
+      "name": "丸山 優希子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-19",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "福田 めぐみ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-18",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "小野塚 喜美子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-18",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "太田 珠理",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-08-18",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "岡本紀子 岡本紀子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-18",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "千田 優希",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-18",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "水谷 祐介",
+      "phone": "08016150448",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-17",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "イシカワ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-08-17",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "小宮 千恵子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-17",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【人気No.2】シルエットカット＋ブローアレンジ 3300円→2100円",
+      "nextReservation": null
+    },
+    {
+      "name": "中島 博之",
+      "phone": "08056448963",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-13",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "鈴木 結花",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-13",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "清水 悠輝",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-13",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "丹治 郁子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-13",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)シルエットカット＋ブロードライ",
+      "nextReservation": null
+    },
+    {
+      "name": "イノウエ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-08-13",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "グエン アイン",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-12",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "デン デン",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-12",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "石井 知美",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-12",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "松元 菜々絵",
+      "phone": "07066710904",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-08-12",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "西澤 亮子",
       "phone": "09043083038",
       "totalVisits": 2,
       "visitsPastYear": 2,
       "lastVisitDate": "2026-08-11",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "中島文菜",
-      "phone": "08088951927",
+      "name": "家串 悠也",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-08-11",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
       "nextReservation": null
     },
     {
-      "name": "西村薫",
+      "name": "山田 恵子",
+      "phone": "08011225856",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-11",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)シルエットカット＋ブロードライ",
+      "nextReservation": null
+    },
+    {
+      "name": "チカ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-11",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "松枝 みづき",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-11",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【人気No.2】シルエットカット＋ブローアレンジ 3300円→2100円",
+      "nextReservation": null
+    },
+    {
+      "name": "ヤマグチ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-11",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ナカヤマ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-11",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "澤良木 叶",
+      "phone": "09046615090",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-11",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "渋井 豊一",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-08-11",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": null
+    },
+    {
+      "name": "サワラキ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-11",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "西村 薫",
       "phone": "09027278738",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
+      "totalVisits": 3,
+      "visitsPastYear": 3,
       "lastVisitDate": "2026-08-11",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": {
         "date": "2026-12-08",
         "time": "11:00"
       }
     },
     {
-      "name": "澤良木叶",
-      "phone": "09046615090",
+      "name": "中島 文菜",
+      "phone": "08088951927",
       "totalVisits": 2,
       "visitsPastYear": 2,
       "lastVisitDate": "2026-08-11",
-      "lastVisitMenu": "カット＋シャンプー",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "結城啓子",
+      "name": "中島 亮太",
+      "phone": "09055897620",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-08-10",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "結城 啓子",
       "phone": "09099699572",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-08-10",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ア ア",
+      "phone": "",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-08-09",
+      "lastVisitMenu": "-",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "18:30"
+      }
+    },
+    {
+      "name": "大沼 和哉",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
-      "lastVisitDate": "2026-08-10",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitDate": "2026-08-09",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
       "nextReservation": null
     },
     {
-      "name": "大家雅美",
+      "name": "千葉 英恵",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-09",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "大家 雅美",
       "phone": "09099581829",
       "totalVisits": 2,
       "visitsPastYear": 2,
       "lastVisitDate": "2026-08-09",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "山下育美",
-      "phone": "09053146714",
+      "name": "友渕 まり",
+      "phone": "09049318170",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-08-09",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "岸田真由子",
-      "phone": "09086360857",
+      "name": "播本 啓子",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
-      "lastVisitDate": "2026-08-05",
-      "lastVisitMenu": "カットカラー",
-      "nextReservation": {
-        "date": "2026-12-23",
-        "time": "17:00"
-      }
+      "lastVisitDate": "2026-08-09",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【人気No.2】シルエットカット＋ブローアレンジ 3300円→2100円",
+      "nextReservation": null
     },
     {
-      "name": "池田育磨",
+      "name": "小川 彩菜",
+      "phone": "08066149149",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-04",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "カネタ",
+      "phone": "",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
+      "lastVisitDate": "2026-08-04",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "池田 育磨",
       "phone": "+817023705438",
       "totalVisits": 2,
       "visitsPastYear": 2,
       "lastVisitDate": "2026-08-04",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "三村睦子",
-      "phone": "08088149170",
+      "name": "阿部 昭枝",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-08-04",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
       "nextReservation": null
     },
     {
-      "name": "小浦綾子",
-      "phone": "09041042245",
+      "name": "本間 絵梨奈",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-08-04",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
     },
     {
-      "name": "居谷真理子",
+      "name": "居谷 真理子",
       "phone": "09024098390",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-08-04",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "中山美由紀",
+      "name": "熊谷 みゆき",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-08-04",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "小浦 綾子",
+      "phone": "09041042245",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-04",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "三村 睦子",
+      "phone": "08088149170",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-04",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "オオトモ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-08-04",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "元生 元生",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-04",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "岡元 にな",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-04",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "中山 美由紀",
       "phone": "08099907018",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-08-03",
-      "lastVisitMenu": "カット＋シャンプー",
-      "nextReservation": null
-    },
-    {
-      "name": "米田千晶",
-      "phone": "08012583711",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-08-03",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "本間 敏明",
+      "phone": "09039567269",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-03",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "米田千晶 米田千晶",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-08-03",
+      "lastVisitMenu": "-",
       "nextReservation": {
         "date": "2026-12-17",
         "time": "17:00"
       }
     },
     {
-      "name": "本間敏明",
-      "phone": "09039567269",
+      "name": "渡辺 さちえ",
+      "phone": "",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-08-03",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "湯元 柊",
+      "phone": "09082964177",
       "totalVisits": 1,
       "visitsPastYear": 1,
-      "lastVisitDate": "2026-08-03",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "湯元柊",
-      "phone": "09082964177",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
       "lastVisitDate": "2026-07-30",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "仲嶋早苗",
+      "name": "仲嶋 早苗",
       "phone": "09060408051",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-07-30",
-      "lastVisitMenu": "カット＋ブロー",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "風祭和子",
-      "phone": "09060039181",
+      "name": "田中 のぶ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-30",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "佐々木 久美",
+      "phone": "",
       "totalVisits": 2,
       "visitsPastYear": 2,
-      "lastVisitDate": "2026-07-28",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitDate": "2026-07-30",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
       "nextReservation": null
     },
     {
-      "name": "松原理恵",
-      "phone": "09045350991",
+      "name": "能登 姿",
+      "phone": "",
       "totalVisits": 2,
       "visitsPastYear": 2,
-      "lastVisitDate": "2026-07-28",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitDate": "2026-07-30",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
     },
     {
-      "name": "HirokiImazawa",
-      "phone": "08033971372",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
-      "lastVisitDate": "2026-07-28",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
-    },
-    {
-      "name": "千葉加奈子",
-      "phone": "08051764045",
+      "name": "畠山 リサ",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-07-28",
-      "lastVisitMenu": "カラーのみブリーチなし",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
     },
     {
-      "name": "戸塚菜雪",
+      "name": "Imazawa Hiroki",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-28",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "松原 理恵",
+      "phone": "0335579475",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-28",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "岡嶋 恭代",
+      "phone": "07012783446",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-28",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "矢田目 光代",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-28",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "戸塚 菜雪",
       "phone": "09010397007",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-07-28",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "児山美穂",
-      "phone": "09021584982",
+      "name": "風祭 和子",
+      "phone": "09060039181",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-07-28",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "前田",
-      "phone": "08050324900",
+      "name": "新保 輝美",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-28",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "佐藤 悠生",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-28",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": null
+    },
+    {
+      "name": "大石 浩代",
+      "phone": "09055488646",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-28",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "かや ふみ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-28",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【人気No.2】シルエットカット＋ブローアレンジ 3300円→2100円",
+      "nextReservation": null
+    },
+    {
+      "name": "濱田 麻衣子",
+      "phone": "09055115656",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-28",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "内野 賀子",
+      "phone": "09035281371",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-27",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "ササキ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-23",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "齋藤 友美",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-23",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "青山 紀美子",
+      "phone": "09060346680",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-23",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "笹木 由美子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-22",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "井上 絢子",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-07-21",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
       "nextReservation": null
     },
     {
-      "name": "中山元延",
-      "phone": "09040638789",
+      "name": "小串 惠津子",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-07-21",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
     },
     {
-      "name": "山田恵子",
-      "phone": "08011225856",
+      "name": "榛葉 尚子",
+      "phone": "",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-07-21",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "アケ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-21",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "早川 明子",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-07-21",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
     },
     {
-      "name": "高橋歩美",
-      "phone": "09079239705",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
+      "name": "鍛治 一樹",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-21",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": null
+    },
+    {
+      "name": "前田 様",
+      "phone": "0369132015",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-21",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ミカストレート",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
       "lastVisitDate": "2026-07-20",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "森瀬里香",
+      "name": "高橋 歩美",
+      "phone": "09079239705",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-20",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "森瀬 里香",
       "phone": "09076803899",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-07-16",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "寺島美栄",
-      "phone": "09080201002",
+      "name": "上野 美音子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-16",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "水上 明美",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-16",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "テラシマ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-16",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "飯沼 力哉",
+      "phone": "09093270634",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-15",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "新村 洋子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-15",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "川村 裕希",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-15",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "アイナ",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-07-14",
-      "lastVisitMenu": "カットカラー",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "渡邉珠実",
-      "phone": "08021287067",
+      "name": "岡本 紀子",
+      "phone": "09025521331",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-14",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【人気No.2】シルエットカット＋ブローアレンジ 3300円→2100円",
+      "nextReservation": null
+    },
+    {
+      "name": "前田 昭代",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-14",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "コバヤシ",
+      "phone": "",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-07-14",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "モロト",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-14",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ハル",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-13",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "白石 淳子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-13",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "シミズ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-07-09",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "久保田 美佐代",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-09",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "飯田 順子",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-07-08",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【前髪カット】バングスカット1000円→500円",
       "nextReservation": null
     },
     {
-      "name": "井上亜由美",
-      "phone": "09064790371",
+      "name": "本田 薫子",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
-      "lastVisitDate": "2026-07-08",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitDate": "2026-07-07",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)前髪の割れ/前髪の縮毛矯正",
       "nextReservation": null
     },
     {
-      "name": "はな",
-      "phone": "１１１",
+      "name": "森 千晶",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-07",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "柏本 智子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-07",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "浅野 雅子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-07",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "橋本 詠子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-07",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【新規限定２０名】ヘアアクセサリープレゼント",
+      "nextReservation": null
+    },
+    {
+      "name": "ツルオカ レイコ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-07-07",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "里 優子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-25",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "イイトシ アヤカ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-25",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "小山内 真弓",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-25",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【人気No.2】シルエットカット＋ブローアレンジ 3300円→2100円",
+      "nextReservation": null
+    },
+    {
+      "name": "フクハラ チカ",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-06-24",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "荒木知美",
-      "phone": "08010063326",
+      "name": "アラキ トモミ",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-06-24",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-14",
-        "time": "17:30"
-      }
+      "lastVisitMenu": "-",
+      "nextReservation": null
     },
     {
-      "name": "松元里美",
-      "phone": "09057347600",
+      "name": "ハナ ハナ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-24",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "下西 隆夫",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-06-23",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": null
+    },
+    {
+      "name": "安部 佳代",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-23",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "ホンマ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-23",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "竹越 由真",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-23",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "松元 里美",
+      "phone": "09057347600",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-06-23",
+      "lastVisitMenu": "-",
       "nextReservation": {
         "date": "2026-12-10",
         "time": "17:30"
       }
     },
     {
-      "name": "藤田佑",
-      "phone": "09094341831",
+      "name": "ツリガ エリコ",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-06-23",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "藤倉 延江",
+      "phone": "09024483791",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-23",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
     },
     {
@@ -1516,116 +3728,539 @@
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-06-23",
-      "lastVisitMenu": "リタッチのみ",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "各務美好",
-      "phone": "08013643482",
+      "name": "藤田 佑",
+      "phone": "09094341831",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-23",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "シブヤ ヨシエ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-23",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ヤマウチ サトミ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-23",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ネギシ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-23",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "宇梶 倫子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-23",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "友渕 まどか",
+      "phone": "09049318170",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-23",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ユミ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-22",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "イマザワ ヒロキ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-22",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "オオヤマ ミヤビ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-22",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "菅谷 まゆみ",
+      "phone": "09047242261",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-06-18",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "カガミ ミヨシ",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-06-18",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "高梨美奈子",
-      "phone": "09026719029",
+      "name": "高橋歩美 高橋歩美",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-06-17",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "クマガイ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-17",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ワタナベ",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-06-16",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "杉山 慎治",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-06-16",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
       "nextReservation": null
     },
     {
-      "name": "高梨美奈子",
-      "phone": "09029719029",
+      "name": "エン",
+      "phone": "",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-06-16",
-      "lastVisitMenu": "シルエットカット",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "大方晃爾",
+      "name": "赤津 未来",
+      "phone": "09071976299",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-06-16",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "サオトメ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-16",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "山口 量子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-16",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "市岡 まゆみ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-16",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【人気No.2】シルエットカット＋ブローアレンジ 3300円→2100円",
+      "nextReservation": null
+    },
+    {
+      "name": "早乙女 美惠",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-16",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "マツダ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-16",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "朝倉 由紀子",
+      "phone": "08061815013",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-15",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "公子 公子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-15",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ノブ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-15",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "中山 みゆき",
+      "phone": "08099907018",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-15",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "大方 晃爾",
       "phone": "08011254741",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-06-11",
-      "lastVisitMenu": "カット＋ブロー",
+      "lastVisitMenu": "-",
       "nextReservation": null
     },
     {
-      "name": "岩城智子",
-      "phone": "09022581159",
-      "totalVisits": 0,
-      "visitsPastYear": 0,
-      "lastVisitDate": null,
-      "lastVisitMenu": null,
-      "nextReservation": {
-        "date": "2026-12-09",
-        "time": "19:00"
-      }
+      "name": "ヨウスケ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-11",
+      "lastVisitMenu": "-",
+      "nextReservation": null
     },
     {
-      "name": "高内京子",
-      "phone": "09029180256",
-      "totalVisits": 0,
-      "visitsPastYear": 0,
-      "lastVisitDate": null,
-      "lastVisitMenu": null,
-      "nextReservation": {
-        "date": "2026-12-22",
-        "time": "14:00"
-      }
+      "name": "久米 純子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-11",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【前髪カット】バングスカット1000円→500円",
+      "nextReservation": null
     },
     {
-      "name": "大友藍",
-      "phone": "09098319810",
-      "totalVisits": 0,
-      "visitsPastYear": 0,
-      "lastVisitDate": null,
-      "lastVisitMenu": null,
-      "nextReservation": {
-        "date": "2026-12-29",
-        "time": "12:00"
-      }
+      "name": "リョウヘイ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-10",
+      "lastVisitMenu": "-",
+      "nextReservation": null
     },
     {
-      "name": "飯田定雄",
-      "phone": "08077323581",
-      "totalVisits": 0,
-      "visitsPastYear": 0,
-      "lastVisitDate": null,
-      "lastVisitMenu": null,
-      "nextReservation": {
-        "date": "2026-12-07",
-        "time": "17:30"
-      }
+      "name": "マサトミ",
+      "phone": "",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
+      "lastVisitDate": "2026-06-10",
+      "lastVisitMenu": "-",
+      "nextReservation": null
     },
     {
-      "name": "平澤康予",
-      "phone": "09053164100",
-      "totalVisits": 0,
-      "visitsPastYear": 0,
-      "lastVisitDate": null,
-      "lastVisitMenu": null,
-      "nextReservation": {
-        "date": "2026-12-10",
-        "time": "18:30"
-      }
+      "name": "竹馬 凌雅",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-09",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": null
     },
     {
-      "name": "篠田拓治",
-      "phone": "09063022788",
-      "totalVisits": 0,
-      "visitsPastYear": 0,
-      "lastVisitDate": null,
-      "lastVisitMenu": null,
-      "nextReservation": {
-        "date": "2026-12-10",
-        "time": "19:00"
-      }
+      "name": "ハオカ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-09",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "宮崎 葵",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-09",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【前髪カット】バングスカット1000円→500円",
+      "nextReservation": null
+    },
+    {
+      "name": "カザマツリ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-09",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "リエ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-09",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "櫻井 眞悠",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-09",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "名嘉眞 朝尚",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-09",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
+      "nextReservation": null
+    },
+    {
+      "name": "中村 広美",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-09",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "森 幸代",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-08",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "井上 千春",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-08",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "石井 聡美",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-08",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "ナガハシ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-08",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "オカモト",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-04",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "宮田 由紀",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-03",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
+    },
+    {
+      "name": "イイヅカ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-02",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ニシザワ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-02",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "ツジ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-02",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "コドモ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-02",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "河村 空翔",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-02",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "イケダ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-02",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "稲生 孝子",
+      "phone": "",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-06-02",
+      "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
+      "nextReservation": null
+    },
+    {
+      "name": "カラー",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-02",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "かい るみこ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-02",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "梅本 友希",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-02",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "ミンミン",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-02",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "長谷川 久麗子",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-01",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "オガワ",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-01",
+      "lastVisitMenu": "-",
+      "nextReservation": null
+    },
+    {
+      "name": "青山 将大",
+      "phone": "",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-06-01",
+      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
+      "nextReservation": null
     }
   ]
 }

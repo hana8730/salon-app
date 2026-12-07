@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:50:00.000Z",
+  "updatedAt": "2026-12-07T12:20:00.000Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
     {
@@ -913,8 +913,8 @@
       "lastVisitDate": "2026-11-03",
       "lastVisitMenu": "-",
       "nextReservation": {
-        "date": "2026-12-08",
-        "time": "12:00"
+        "date": "2026-12-15",
+        "time": "14:30"
       }
     },
     {
@@ -1093,8 +1093,8 @@
       "lastVisitDate": "2026-10-27",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": {
-        "date": "2026-12-07",
-        "time": "18:30"
+        "date": "2026-12-15",
+        "time": "19:00"
       }
     },
     {
@@ -1125,7 +1125,10 @@
       "visitsPastYear": 2,
       "lastVisitDate": "2026-10-27",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "16:30"
+      }
     },
     {
       "name": "佐野",
@@ -1732,12 +1735,15 @@
     },
     {
       "name": "小林 えり",
-      "phone": "",
+      "phone": "09082084126",
       "totalVisits": 2,
       "visitsPastYear": 2,
       "lastVisitDate": "2026-10-07",
       "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "11:30"
+      }
     },
     {
       "name": "岸田 真由子",
@@ -1767,7 +1773,10 @@
       "visitsPastYear": 2,
       "lastVisitDate": "2026-10-06",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-15",
+        "time": "17:30"
+      }
     },
     {
       "name": "下田 信雄",

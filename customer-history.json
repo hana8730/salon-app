@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-07T12:20:00.000Z",
+  "updatedAt": "2026-12-08T06:50:00.000Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
+    {
+      "name": "飯田 定雄",
+      "phone": "08077323581",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-12-07",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": {
+        "date": "2026-12-07",
+        "time": "17:30"
+      }
+    },
     {
       "name": "松平 優佳",
       "phone": "",
@@ -741,7 +753,10 @@
       "visitsPastYear": 3,
       "lastVisitDate": "2026-11-17",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-15",
+        "time": "13:30"
+      }
     },
     {
       "name": "越後谷 英里",
@@ -1246,18 +1261,6 @@
       "lastVisitDate": "2026-10-26",
       "lastVisitMenu": "-",
       "nextReservation": null
-    },
-    {
-      "name": "飯田 定雄",
-      "phone": "08077323581",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-10-26",
-      "lastVisitMenu": "(ｸｰﾎﾟﾝ)メンズシルエットカット2200円→1650円",
-      "nextReservation": {
-        "date": "2026-12-07",
-        "time": "17:30"
-      }
     },
     {
       "name": "町田雅代",
@@ -2848,12 +2851,15 @@
     },
     {
       "name": "本間 絵梨奈",
-      "phone": "",
+      "phone": "08040862424",
       "totalVisits": 1,
       "visitsPastYear": 1,
       "lastVisitDate": "2026-08-04",
       "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-16",
+        "time": "17:00"
+      }
     },
     {
       "name": "居谷 真理子",

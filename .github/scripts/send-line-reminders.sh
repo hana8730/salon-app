@@ -26,7 +26,10 @@ jq -c '.[]' targets.json | while IFS= read -r row; do
   NAME=$(echo "$row"   | jq -r '.customerName')
   TIME=$(echo "$row"   | jq -r '.time')
   USERID=$(echo "$row" | jq -r '.lineUserId')
-  TEXT="${NAME}様、明日 ${TIME} ご来店予定です。よろしくお願いいたします。"
+  TEXT="${NAME}様
+美容室アイシスです
+明日${TIME} ご来店予定です。
+よろしくお願いします"
 
   PAYLOAD=$(jq -n --arg to "$USERID" --arg text "$TEXT" '{to:$to, messages:[{type:"text", text:$text}]}')
 

@@ -2,7 +2,7 @@
 set -uo pipefail
 
 FIREBASE_URL="https://salon-app-c1357-default-rtdb.asia-southeast1.firebasedatabase.app/reservations.json"
-TOMORROW=$(TZ='Asia/Tokyo' date -d tomorrow +%Y-%m-%d)
+TOMORROW="${TARGET_DATE:-$(TZ='Asia/Tokyo' date -d tomorrow +%Y-%m-%d)}"
 
 echo "対象日: ${TOMORROW}"
 

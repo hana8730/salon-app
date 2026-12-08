@@ -3,14 +3,19 @@ name: LINE前日リマインド送信
 on:
   schedule:
     - cron: '0 9 * * *'  # 毎日 18:00 JST (09:00 UTC)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: 'テスト用: 対象日をYYYY-MM-DDで指定（空欄なら明日を自動計算）'
+        required: false
 
 jobs:
   send-reminders:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: 前日リマインド送信
+      - name: リマインド送信
         env:
           LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+          TARGET_DATE: ${{ github.event.inputs.target_date }}
         run: bash .github/scripts/send-line-reminders.sh

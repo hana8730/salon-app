@@ -622,6 +622,8 @@
   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
   <!-- EmailJS SDK -->
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <!-- LINE LIFF SDK（前日リマインド送信のためLINE userIdを取得） -->
+  <script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
 </head>
 <body>
 
@@ -860,12 +862,30 @@ const firebaseConfig = {
 firebase.initializeApp(firebaseConfig);
 const fbDB = firebase.database();
 
+// ─── LINE LIFF 初期化（前日リマインド自動送信用のLINE userId取得） ──────────────
+// LINE Developersコンソールで発行したLIFF IDをここに設定する（未設定の間は何もしない）
+const LIFF_ID = 'YOUR_LIFF_ID_HERE';
+let lineUserId = null;
+const liffReady = (async () => {
+  try {
+    if (!LIFF_ID || LIFF_ID === 'YOUR_LIFF_ID_HERE') return;
+    await liff.init({ liffId: LIFF_ID });
+    if (liff.isLoggedIn()) {
+      const profile = await liff.getProfile();
+      lineUserId = profile.userId;
+    }
+  } catch (e) {
+    console.warn('LIFF init failed（LINE以外のブラウザで開いた場合は想定通り）', e);
+  }
+})();
+
 // Firebase に予約を保存
 // 新規予約は push() でユニークキーを生成し衝突を防ぐ。更新は既存の fbKey を使う。
-function saveResToFirebase(r) {
+async function saveResToFirebase(r) {
   if (!r.fbKey) {
     r.fbKey = fbDB.ref('reservations').push().key;
   }
+  await liffReady; // lineUserId の取得完了を待ってから保存（通常は即時完了）
   fbDB.ref('reservations/' + r.fbKey).set({
     localId:      r.id,
     fbKey:        r.fbKey,
@@ -877,6 +897,7 @@ function saveResToFirebase(r) {
     menuId:       r.menuId,
     notes:        r.notes || '',
     source:       'customer',
+    lineUserId:   lineUserId || null,
     updatedAt:    Date.now()
   });
 }

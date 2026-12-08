@@ -29,6 +29,8 @@ GitHub Pages（https://hana8730.github.io/salon-app/）でホスト。
 | `sb-sync.json` | SalonBoard予約データ（自動同期対象） |
 | `system-diagram.html` | システム構成図 |
 | `tools/sb-bookmark.html` | SalonBoard同期ブックマークレット設定ページ |
+| `.github/workflows/line-reminder.yml` | 前日LINEリマインド自動送信（毎日18:00 JST） |
+| `.github/scripts/send-line-reminders.sh` | 上記ワークフローが呼ぶ送信スクリプト |
 
 ## データフロー
 1. SalonBoard → sb-sync.json（/syncコマンドで同期） → 管理アプリ（グレー「SB」タグ）
@@ -39,6 +41,16 @@ GitHub Pages（https://hana8730.github.io/salon-app/）でホスト。
 - プロジェクト: salon-app-c1357
 - Realtime Database: https://salon-app-c1357-default-rtdb.asia-southeast1.firebasedatabase.app
 - セキュリティルール: reservations配下のみ読み書き可、データ構造バリデーションあり
+
+## LINE前日リマインド自動送信（2026-12-08導入）
+- **目的**: 顧客アプリ(customer.html)経由の予約について、前日に自動でLINEメッセージを送る（はなさんの手作業なし）
+- **仕組み**: customer.htmlにLINE LIFFを組み込み、LINEアプリ内で開いた顧客のLINE userIdを予約データ(`lineUserId`)としてFirebaseに保存。GitHub Actions（`.github/workflows/line-reminder.yml`、毎日18:00 JST）が翌日分の予約を検索し、LINE Messaging APIのpushで送信する。
+- **前提**: 顧客がLINEアプリ内（LINE公式アカウントのトーク等から開いたブラウザ）でcustomer.htmlにアクセスした場合のみ`lineUserId`が取得できる。PC等の通常ブラウザから開いた予約には紐付かない。
+- **未設定項目（はなさんの作業が必要・2026-12-08時点で未完了）**:
+  1. LINE公式アカウントでMessaging APIを有効化（LINE Official Account Manager → 設定 → Messaging API）
+  2. LINE Developersコンソールで同アカウントの「LIFF」アプリを作成し、発行されたLIFF IDを `customer.html` 内の `LIFF_ID = 'YOUR_LIFF_ID_HERE'` に設定
+  3. Messaging APIの「チャネルアクセストークン（長期）」を発行し、GitHubリポジトリのSecrets（`LINE_CHANNEL_ACCESS_TOKEN`）に登録
+- 上記3点が未設定の間は、LIFF初期化はエラーを出さず単にスキップされ、リマインド送信スクリプトも対象0件で何もしない（既存機能への影響なし）
 
 ## SalonBoard 予約抽出の仕様
 - スケジュールURL: `https://salonboard.com/CLP/bt/schedule/salonSchedule/?date=YYYYMMDD`

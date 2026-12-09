@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-08T06:50:00.000Z",
+  "updatedAt": "2026-12-09T14:50:00.000Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
+    {
+      "name": "澤野 陽子",
+      "phone": "07064307036",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-12-08",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "12:30"
+      }
+    },
+    {
+      "name": "國分 加奈",
+      "phone": "08020226200",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-12-08",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "19:00"
+      }
+    },
+    {
+      "name": "田中 明子",
+      "phone": "08033402747",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-12-08",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "16:30"
+      }
+    },
+    {
+      "name": "小林 えり",
+      "phone": "09082084126",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-12-08",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "11:30"
+      }
+    },
+    {
+      "name": "福留 愛弓",
+      "phone": "09072136463",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-12-08",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "10:30"
+      }
+    },
+    {
+      "name": "西村 薫",
+      "phone": "09027278738",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-12-08",
+      "lastVisitMenu": "カット＋ブロー",
+      "nextReservation": {
+        "date": "2026-12-08",
+        "time": "11:00"
+      }
+    },
     {
       "name": "飯田 定雄",
       "phone": "08077323581",
@@ -189,7 +261,10 @@
       "visitsPastYear": 3,
       "lastVisitDate": "2026-12-01",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2027-01-13",
+        "time": "17:00"
+      }
     },
     {
       "name": "渡邉 珠実",
@@ -582,18 +657,6 @@
       "nextReservation": null
     },
     {
-      "name": "澤野 陽子",
-      "phone": "07064307036",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-11-19",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "12:30"
-      }
-    },
-    {
       "name": "サトウ エリカ",
       "phone": "",
       "totalVisits": 1,
@@ -793,18 +856,6 @@
       "lastVisitDate": "2026-11-17",
       "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
-    },
-    {
-      "name": "國分 加奈",
-      "phone": "08020226200",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
-      "lastVisitDate": "2026-11-05",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "19:00"
-      }
     },
     {
       "name": "福村 衛",
@@ -1132,18 +1183,6 @@
       "lastVisitDate": "2026-10-27",
       "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
-    },
-    {
-      "name": "田中 明子",
-      "phone": "08033402747",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
-      "lastVisitDate": "2026-10-27",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "16:30"
-      }
     },
     {
       "name": "佐野",
@@ -1737,18 +1776,6 @@
       "nextReservation": null
     },
     {
-      "name": "小林 えり",
-      "phone": "09082084126",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
-      "lastVisitDate": "2026-10-07",
-      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "11:30"
-      }
-    },
-    {
       "name": "岸田 真由子",
       "phone": "09086360857",
       "totalVisits": 2,
@@ -2020,18 +2047,6 @@
       "lastVisitDate": "2026-09-29",
       "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
       "nextReservation": null
-    },
-    {
-      "name": "福留 愛弓",
-      "phone": "09072136463",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-09-29",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "10:30"
-      }
     },
     {
       "name": "濱田 麻衣子",
@@ -2725,18 +2740,6 @@
       "lastVisitDate": "2026-08-11",
       "lastVisitMenu": "-",
       "nextReservation": null
-    },
-    {
-      "name": "西村 薫",
-      "phone": "09027278738",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-08-11",
-      "lastVisitMenu": "-",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "11:00"
-      }
     },
     {
       "name": "中島 文菜",

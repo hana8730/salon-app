@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:15:00.000Z",
+  "updatedAt": "2026-12-11T04:45:00.000Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
     {
@@ -468,7 +468,10 @@
       "visitsPastYear": 7,
       "lastVisitDate": "2026-11-26",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-29",
+        "time": "15:00"
+      }
     },
     {
       "name": "高梨 美奈子",
@@ -1080,7 +1083,10 @@
       "visitsPastYear": 1,
       "lastVisitDate": "2026-11-03",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-15",
+        "time": "15:30"
+      }
     },
     {
       "name": "坂本 利恵",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:50:00.000Z",
+  "updatedAt": "2026-12-12T10:40:00.000Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
     {
@@ -951,7 +951,10 @@
       "visitsPastYear": 3,
       "lastVisitDate": "2026-11-05",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-22",
+        "time": "19:00"
+      }
     },
     {
       "name": "井上 祐実",

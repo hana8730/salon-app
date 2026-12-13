@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ショップ | サロン</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* ── Variables（customer.htmlと共通のカラー・フォント） ───── */
+    :root {
+      --primary:   #C75B8A;
+      --primary-h: #b04a77;
+      --accent:    #F4845F;
+      --bg:        #F7F4F9;
+      --surface:   #FFFFFF;
+      --border:    #E6DEF0;
+      --text:      #2D1F33;
+      --sub:       #7A6B82;
+      --danger:    #D9534F;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, 'Helvetica Neue', sans-serif;
+      background: var(--bg); color: var(--text);
+    }
+
+    .s-header {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 0 16px; height: 56px;
+      display: flex; align-items: center; justify-content: space-between;
+      position: sticky; top: 0; z-index: 100;
+    }
+    .s-logo { font-size: 1.15rem; font-weight: 700; color: var(--primary); }
+    .s-back {
+      font-size: .82rem; color: var(--sub); text-decoration: none;
+      border: 1.5px solid var(--border); border-radius: 20px; padding: 6px 14px;
+      transition: all .18s;
+    }
+    .s-back:hover { border-color: var(--primary); color: var(--primary); }
+
+    .s-page-title {
+      font-family: 'Klee One', sans-serif;
+      font-size: 1.3rem; font-weight: 600;
+      padding: 20px 16px 4px; color: var(--text);
+    }
+    .s-page-sub {
+      padding: 0 16px 18px; font-size: .85rem; color: var(--sub);
+    }
+
+    .s-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 16px;
+      padding: 0 16px 40px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .s-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; overflow: hidden;
+      box-shadow: 0 4px 16px rgba(199,91,138,.08);
+      display: flex; flex-direction: column;
+    }
+
+    .s-photo-wrap {
+      width: 100%; aspect-ratio: 1 / 1; background: #F3EEF7;
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden; position: relative;
+    }
+    .s-photo-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .s-photo-placeholder {
+      font-size: .8rem; color: var(--sub); text-align: center; padding: 12px;
+    }
+
+    .s-badge-soldout {
+      position: absolute; top: 10px; left: 10px;
+      background: var(--danger); color: #fff;
+      font-size: .72rem; font-weight: 700;
+      padding: 4px 10px; border-radius: 20px;
+      letter-spacing: .03em;
+    }
+
+    .s-body { padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .s-name { font-size: 1rem; font-weight: 700; }
+    .s-price { font-size: 1.15rem; font-weight: 700; color: var(--primary); }
+    .s-stock { font-size: .82rem; color: var(--sub); }
+    .s-stock.low { color: var(--accent); font-weight: 600; }
+    .s-stock.soldout { color: var(--danger); font-weight: 700; }
+
+    .s-qty-row {
+      display: flex; align-items: center; gap: 10px; margin-top: 4px;
+    }
+    .s-qty-label { font-size: .8rem; color: var(--sub); }
+    .s-qty-select {
+      padding: 6px 10px; border: 1.5px solid var(--border); border-radius: 8px;
+      font-size: .9rem; background: var(--surface); color: var(--text);
+    }
+
+    .s-order-btn {
+      margin-top: auto; width: 100%; padding: 12px;
+      background: var(--primary); color: #fff; border: none;
+      border-radius: 10px; font-size: .92rem; font-weight: 700;
+      cursor: pointer; transition: background .18s;
+    }
+    .s-order-btn:hover { background: var(--primary-h); }
+    .s-order-btn:disabled {
+      background: #E0D7E8; color: var(--sub); cursor: not-allowed;
+    }
+
+    .s-proto-note {
+      max-width: 960px; margin: 0 auto 24px; padding: 0 16px;
+    }
+    .s-proto-note div {
+      background: #FFF7EC; border: 1px solid #F3D9AE;
+      color: #8a6416; font-size: .82rem; line-height: 1.6;
+      border-radius: 10px; padding: 12px 14px;
+    }
+
+    @media (max-width: 480px) {
+      .s-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; padding: 0 12px 32px; }
+      .s-page-title { padding: 16px 12px 4px; font-size: 1.15rem; }
+      .s-page-sub { padding: 0 12px 14px; }
+      .s-proto-note { padding: 0 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="s-header">
+    <span class="s-logo">ショップ</span>
+    <a class="s-back" href="customer.html">ご予約へ戻る</a>
+  </header>
+
+  <h1 class="s-page-title">サロンのショップ</h1>
+  <p class="s-page-sub">店頭にある在庫からご案内しています。</p>
+
+  <div class="s-proto-note">
+    <div>
+      これは試作ページです。「注文する」ボタンはまだ実際の注文処理につながっていません（受け取り方法・支払い方法・注文確定の仕組みは未定のため）。表示内容のご確認用です。
+    </div>
+  </div>
+
+  <div class="s-grid" id="shop-grid"></div>
+
+  <script>
+    /* ====================================================
+       商品データ（ここを編集すれば価格・在庫が変わります）
+       ==================================================== */
+    const SHOP_PRODUCTS = [
+      {
+        id: 'dryer',
+        name: 'ドライヤー',
+        price: 6000,
+        stock: 3,
+        unit: '個',
+        photo: 'images/shop-dryer.jpg'
+      },
+      {
+        id: 'earphone',
+        name: 'イヤホン',
+        price: 1000,
+        stock: 5,
+        unit: '個',
+        photo: 'images/shop-earphone.jpg'
+      },
+      {
+        id: 'trashbag45',
+        name: 'ゴミ袋 45リットル 100枚入り',
+        price: 700,
+        stock: 5,
+        unit: '個',
+        photo: null
+      },
+      {
+        id: 'tablet',
+        name: 'タブレット',
+        price: 9000,
+        stock: 1,
+        unit: '台',
+        photo: 'images/shop-tablet.jpg'
+      }
+    ];
+    /* ==================================================== */
+
+    function renderShop() {
+      const grid = document.getElementById('shop-grid');
+      grid.innerHTML = '';
+
+      SHOP_PRODUCTS.forEach(p => {
+        const soldOut = p.stock <= 0;
+        const card = document.createElement('div');
+        card.className = 's-card';
+
+        const photoHtml = p.photo
+          ? `<img src="${p.photo}" alt="${p.name}">`
+          : `<div class="s-photo-placeholder">写真準備中</div>`;
+
+        const stockClass = soldOut ? 'soldout' : (p.stock <= 2 ? 'low' : '');
+        const stockText = soldOut ? '売り切れ' : `残り${p.stock}${p.unit}`;
+
+        let qtyOptions = '';
+        for (let i = 1; i <= p.stock; i++) {
+          qtyOptions += `<option value="${i}">${i}</option>`;
+        }
+
+        card.innerHTML = `
+          <div class="s-photo-wrap">
+            ${photoHtml}
+            ${soldOut ? '<span class="s-badge-soldout">売り切れ</span>' : ''}
+          </div>
+          <div class="s-body">
+            <div class="s-name">${p.name}</div>
+            <div class="s-price">¥${p.price.toLocaleString()}</div>
+            <div class="s-stock ${stockClass}">${stockText}</div>
+            ${!soldOut ? `
+              <div class="s-qty-row">
+                <span class="s-qty-label">数量</span>
+                <select class="s-qty-select" data-id="${p.id}">${qtyOptions}</select>
+              </div>
+            ` : ''}
+            <button class="s-order-btn" ${soldOut ? 'disabled' : ''} data-id="${p.id}">
+              ${soldOut ? '売り切れ' : '注文する（準備中）'}
+            </button>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+
+      // 試作段階：注文ボタンは実処理につながず、案内のみ表示
+      grid.querySelectorAll('.s-order-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          alert('こちらは試作ページです。注文の受付はまだ開始していません。');
+        });
+      });
+    }
+
+    renderShop();
+  </script>
+
+</body>
+</html>

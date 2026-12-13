@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:50:00.000Z",
+  "updatedAt": "2026-12-13T09:40:00.000Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
     {
@@ -1438,6 +1438,18 @@
       "lastVisitDate": "2026-10-21",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
+    },
+    {
+      "name": "新村 洋子",
+      "phone": "07055961166",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-10-21",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": {
+        "date": "2026-12-23",
+        "time": "17:30"
+      }
     },
     {
       "name": "岩見 咲良",
@@ -3213,15 +3225,6 @@
       "visitsPastYear": 2,
       "lastVisitDate": "2026-07-16",
       "lastVisitMenu": "-",
-      "nextReservation": null
-    },
-    {
-      "name": "新村 洋子",
-      "phone": "",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-07-15",
-      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
       "nextReservation": null
     },
     {

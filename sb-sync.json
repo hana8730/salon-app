@@ -1,5 +1,5 @@
 {
-  "syncTime": "2026-12-13T02:45:00.000Z",
+  "syncTime": "2026-12-13T09:35:00.000Z",
   "reservations": [
     {"date":"2026-12-14","time":"17:00","customerName":"師水佑実子 様","reservationNo":"YH84873662","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-12-14","time":"17:30","customerName":"荒木知美 様","reservationNo":"YH84294329","stylist":"ハナ","menu":"シルエットカット","duration":90,"source":"salonboard"},
@@ -38,6 +38,7 @@
     {"date":"2026-12-22","time":"18:00","customerName":"甲斐妙子 様","reservationNo":"YH82746241","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-12-22","time":"19:00","customerName":"福村衛 様","reservationNo":"YH88476723","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-12-23","time":"17:00","customerName":"岸田真由子 様","reservationNo":"YH81561217","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
+    {"date":"2026-12-23","time":"17:30","customerName":"新村洋子 様","reservationNo":"YH89055200","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-12-24","time":"17:00","customerName":"大石浩代 様","reservationNo":"YH82109070","stylist":"ハナ","menu":"カットカラー","duration":90,"source":"salonboard"},
     {"date":"2026-12-24","time":"18:30","customerName":"篠 千夏 様","reservationNo":"BG11743232","stylist":"ハナ","menu":"【超人気！】レディースシルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-12-29","time":"10:00","customerName":"稲葉 碧香 様","reservationNo":"BG19452530","stylist":"ハナ","menu":"【学割U24】学生カット","duration":30,"source":"salonboard"},

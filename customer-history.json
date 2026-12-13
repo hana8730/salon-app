@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:40:00.000Z",
+  "updatedAt": "2026-12-13T10:50:00.000Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
     {
@@ -3045,7 +3045,10 @@
       "visitsPastYear": 1,
       "lastVisitDate": "2026-07-28",
       "lastVisitMenu": "-",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-28",
+        "time": "17:00"
+      }
     },
     {
       "name": "風祭 和子",

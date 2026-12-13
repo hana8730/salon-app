@@ -6,6 +6,8 @@
   <title>ショップ | サロン</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap" rel="stylesheet">
+  <!-- EmailJS SDK（customer.htmlの予約通知メールと同じ仕組みを流用） -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
   <style>
     /* ── Variables（customer.htmlと共通のカラー・フォント） ───── */
     :root {
@@ -125,6 +127,59 @@
       .s-page-sub { padding: 0 12px 14px; }
       .s-proto-note { padding: 0 12px; }
     }
+
+    /* ── 購入・来店予約モーダル ─────────────────────── */
+    .s-modal-overlay {
+      display: none; position: fixed; inset: 0; z-index: 200;
+      background: rgba(45,31,51,.45);
+      align-items: center; justify-content: center; padding: 16px;
+    }
+    .s-modal-overlay.open { display: flex; }
+    .s-modal {
+      background: var(--surface); border-radius: 18px;
+      width: 100%; max-width: 420px; max-height: 90vh; overflow-y: auto;
+      padding: 24px 22px;
+    }
+    .s-modal h2 {
+      font-family: 'Klee One', sans-serif; font-size: 1.1rem; margin-bottom: 4px;
+    }
+    .s-modal-item {
+      font-size: .88rem; color: var(--sub); margin-bottom: 18px;
+    }
+    .s-modal label {
+      display: block; font-size: .82rem; font-weight: 600; color: var(--sub);
+      margin: 14px 0 6px;
+    }
+    .s-modal input[type="date"],
+    .s-modal input[type="time"],
+    .s-modal input[type="text"] {
+      width: 100%; padding: 11px 12px; border: 1.5px solid var(--border);
+      border-radius: 8px; font-size: .95rem; outline: none; font-family: inherit;
+    }
+    .s-modal input:focus { border-color: var(--primary); }
+    .s-modal-actions {
+      margin-top: 22px; display: flex; gap: 10px;
+    }
+    .s-modal-cancel {
+      flex: 1; padding: 12px; border-radius: 10px; border: 1.5px solid var(--border);
+      background: transparent; color: var(--sub); font-weight: 600; cursor: pointer;
+    }
+    .s-modal-submit {
+      flex: 2; padding: 12px; border-radius: 10px; border: none;
+      background: var(--primary); color: #fff; font-weight: 700; cursor: pointer;
+    }
+    .s-modal-submit:hover { background: var(--primary-h); }
+    .s-modal-submit:disabled { background: #E0D7E8; color: var(--sub); cursor: not-allowed; }
+    .s-modal-error {
+      color: var(--danger); font-size: .8rem; margin-top: 10px; display: none;
+    }
+    .s-modal-done {
+      text-align: center; padding: 10px 0 4px;
+    }
+    .s-modal-done .ok-mark {
+      font-size: 2.2rem; margin-bottom: 10px;
+    }
+    .s-modal-done p { font-size: .9rem; color: var(--sub); line-height: 1.7; }
   </style>
 </head>
 <body>
@@ -139,11 +194,49 @@
 
   <div class="s-proto-note">
     <div>
-      これは試作ページです。「注文する」ボタンはまだ実際の注文処理につながっていません（受け取り方法・支払い方法・注文確定の仕組みは未定のため）。表示内容のご確認用です。
+      これは試作ページです。「注文する」ボタンを押すと、お名前・ご来店予定日時を入力の上で、はなさん宛てに通知メールが届きます。ただし支払い方法・お渡し方法はまだ未定のため、来店時に直接ご案内する前提です。
     </div>
   </div>
 
   <div class="s-grid" id="shop-grid"></div>
+
+  <!-- 購入・来店予約モーダル -->
+  <div class="s-modal-overlay" id="order-modal-overlay">
+    <div class="s-modal" id="order-modal">
+      <!-- 入力フォーム -->
+      <div id="order-form-step">
+        <h2 id="order-modal-title">ご来店予定の確認</h2>
+        <div class="s-modal-item" id="order-modal-item"></div>
+
+        <label for="order-name">お名前</label>
+        <input type="text" id="order-name" placeholder="例）花澤 太郎">
+
+        <label for="order-date">ご来店予定日</label>
+        <input type="date" id="order-date">
+
+        <label for="order-time">ご来店予定時刻（目安）</label>
+        <input type="time" id="order-time">
+
+        <div class="s-modal-error" id="order-modal-error">お名前・ご来店予定日時をご入力ください。</div>
+
+        <div class="s-modal-actions">
+          <button class="s-modal-cancel" id="order-modal-cancel">やめる</button>
+          <button class="s-modal-submit" id="order-modal-submit">この内容で予約する</button>
+        </div>
+      </div>
+
+      <!-- 完了画面 -->
+      <div id="order-done-step" style="display:none;">
+        <div class="s-modal-done">
+          <div class="ok-mark">✅</div>
+          <p>ご予約を受け付けました。<br>当日のご来店をお待ちしております。</p>
+        </div>
+        <div class="s-modal-actions">
+          <button class="s-modal-submit" id="order-modal-close" style="flex:1;">閉じる</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script>
     /* ====================================================
@@ -184,6 +277,66 @@
       }
     ];
     /* ==================================================== */
+
+    // customer.htmlの予約通知メールと同じEmailJS設定を流用
+    emailjs.init('JBfpsbse34tP3lsdi');
+
+    let currentOrderProduct = null;
+
+    function sendOrderEmail(product, customerName, visitDate, visitTime) {
+      const dateLabel = visitDate ? visitDate.replace(/-/g, '/') : '(未入力)';
+      const timeLabel = visitTime || '(未入力)';
+      emailjs.send('service_8gqr39v', 'template_4lq4gfv', {
+        title:   `ショップ購入【${product.name}】`,
+        subject: `ショップ購入【${product.name}】`,
+        name:    customerName,
+        time:    `${dateLabel} ${timeLabel}（${product.name}）`,
+        message: `【商品】${product.name} 1${product.unit}\n【金額】¥${product.price.toLocaleString()}\n【来店予定日】${dateLabel}\n【来店予定時刻】${timeLabel}\n【お名前】${customerName}`,
+        email:   ''
+      }).catch(() => {}); // 送信に失敗しても予約受付自体は進める
+    }
+
+    function openOrderModal(product) {
+      currentOrderProduct = product;
+      document.getElementById('order-modal-item').textContent =
+        `${product.name}　¥${product.price.toLocaleString()} × 1${product.unit}`;
+      document.getElementById('order-name').value = '';
+      document.getElementById('order-date').value = '';
+      document.getElementById('order-time').value = '';
+      document.getElementById('order-modal-error').style.display = 'none';
+      document.getElementById('order-form-step').style.display = '';
+      document.getElementById('order-done-step').style.display = 'none';
+      document.getElementById('order-modal-overlay').classList.add('open');
+    }
+
+    function closeOrderModal() {
+      document.getElementById('order-modal-overlay').classList.remove('open');
+      currentOrderProduct = null;
+    }
+
+    document.getElementById('order-modal-cancel').addEventListener('click', closeOrderModal);
+    document.getElementById('order-modal-close').addEventListener('click', closeOrderModal);
+    document.getElementById('order-modal-overlay').addEventListener('click', (e) => {
+      if (e.target.id === 'order-modal-overlay') closeOrderModal();
+    });
+
+    document.getElementById('order-modal-submit').addEventListener('click', () => {
+      const name = document.getElementById('order-name').value.trim();
+      const date = document.getElementById('order-date').value;
+      const time = document.getElementById('order-time').value;
+      const errorEl = document.getElementById('order-modal-error');
+
+      if (!name || !date || !time) {
+        errorEl.style.display = 'block';
+        return;
+      }
+      errorEl.style.display = 'none';
+
+      sendOrderEmail(currentOrderProduct, name, date, time);
+
+      document.getElementById('order-form-step').style.display = 'none';
+      document.getElementById('order-done-step').style.display = '';
+    });
 
     function renderShop() {
       const grid = document.getElementById('shop-grid');
@@ -229,10 +382,10 @@
         grid.appendChild(card);
       });
 
-      // 試作段階：注文ボタンは実処理につながず、案内のみ表示
       grid.querySelectorAll('.s-order-btn').forEach(btn => {
         btn.addEventListener('click', () => {
-          alert('こちらは試作ページです。注文の受付はまだ開始していません。');
+          const product = SHOP_PRODUCTS.find(p => p.id === btn.dataset.id);
+          if (product) openOrderModal(product);
         });
       });
     }

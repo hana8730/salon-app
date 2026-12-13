@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:15:00.000Z",
+  "updatedAt": "2026-12-13T02:50:00.000Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
     {
@@ -9,10 +9,7 @@
       "visitsPastYear": 2,
       "lastVisitDate": "2026-12-10",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-10",
-        "time": "17:30"
-      }
+      "nextReservation": null
     },
     {
       "name": "井上勝久",
@@ -21,10 +18,7 @@
       "visitsPastYear": 1,
       "lastVisitDate": "2026-12-10",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-10",
-        "time": "18:00"
-      }
+      "nextReservation": null
     },
     {
       "name": "篠田 拓治",
@@ -33,10 +27,7 @@
       "visitsPastYear": 1,
       "lastVisitDate": "2026-12-10",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-10",
-        "time": "19:00"
-      }
+      "nextReservation": null
     },
     {
       "name": "清水 喜代香",
@@ -45,10 +36,7 @@
       "visitsPastYear": 1,
       "lastVisitDate": "2026-12-10",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-10",
-        "time": "17:00"
-      }
+      "nextReservation": null
     },
     {
       "name": "平澤康予",
@@ -57,10 +45,7 @@
       "visitsPastYear": 0,
       "lastVisitDate": "2026-12-10",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-10",
-        "time": "18:30"
-      }
+      "nextReservation": null
     },
     {
       "name": "島野広子",
@@ -69,10 +54,7 @@
       "visitsPastYear": 3,
       "lastVisitDate": "2026-12-09",
       "lastVisitMenu": "カットカラー",
-      "nextReservation": {
-        "date": "2026-12-09",
-        "time": "17:00"
-      }
+      "nextReservation": null
     },
     {
       "name": "岩城智子",
@@ -81,10 +63,7 @@
       "visitsPastYear": 0,
       "lastVisitDate": "2026-12-09",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-09",
-        "time": "19:00"
-      }
+      "nextReservation": null
     },
     {
       "name": "澤野 陽子",
@@ -93,10 +72,7 @@
       "visitsPastYear": 3,
       "lastVisitDate": "2026-12-08",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "12:30"
-      }
+      "nextReservation": null
     },
     {
       "name": "國分 加奈",
@@ -105,10 +81,7 @@
       "visitsPastYear": 2,
       "lastVisitDate": "2026-12-08",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "19:00"
-      }
+      "nextReservation": null
     },
     {
       "name": "田中 明子",
@@ -117,10 +90,7 @@
       "visitsPastYear": 2,
       "lastVisitDate": "2026-12-08",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "16:30"
-      }
+      "nextReservation": null
     },
     {
       "name": "小林 えり",
@@ -129,10 +99,7 @@
       "visitsPastYear": 2,
       "lastVisitDate": "2026-12-08",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "11:30"
-      }
+      "nextReservation": null
     },
     {
       "name": "福留 愛弓",
@@ -141,10 +108,7 @@
       "visitsPastYear": 3,
       "lastVisitDate": "2026-12-08",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "10:30"
-      }
+      "nextReservation": null
     },
     {
       "name": "西村 薫",
@@ -153,10 +117,7 @@
       "visitsPastYear": 3,
       "lastVisitDate": "2026-12-08",
       "lastVisitMenu": "カット＋ブロー",
-      "nextReservation": {
-        "date": "2026-12-08",
-        "time": "11:00"
-      }
+      "nextReservation": null
     },
     {
       "name": "飯田 定雄",
@@ -165,10 +126,7 @@
       "visitsPastYear": 1,
       "lastVisitDate": "2026-12-07",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-07",
-        "time": "17:30"
-      }
+      "nextReservation": null
     },
     {
       "name": "松平 優佳",
@@ -1929,10 +1887,7 @@
       "visitsPastYear": 2,
       "lastVisitDate": "2026-10-06",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-15",
-        "time": "15:30"
-      }
+      "nextReservation": null
     },
     {
       "name": "佐野 麻子",
@@ -2988,10 +2943,7 @@
       "visitsPastYear": 1,
       "lastVisitDate": "2026-08-03",
       "lastVisitMenu": "-",
-      "nextReservation": {
-        "date": "2026-12-17",
-        "time": "17:00"
-      }
+      "nextReservation": null
     },
     {
       "name": "渡辺 さちえ",

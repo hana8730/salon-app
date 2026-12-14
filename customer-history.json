@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:05:00.000Z",
+  "updatedAt": "2026-12-14T08:43:36.912Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
     {
@@ -2151,7 +2151,10 @@
       "visitsPastYear": 2,
       "lastVisitDate": "2026-09-22",
       "lastVisitMenu": "-",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-22",
+        "time": "17:30"
+      }
     },
     {
       "name": "吉田 和代",

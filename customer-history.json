@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:20:00.000Z",
+  "updatedAt": "2026-12-14T00:35:00.000Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
     {
@@ -1014,10 +1014,7 @@
       "visitsPastYear": 3,
       "lastVisitDate": "2026-11-03",
       "lastVisitMenu": "-",
-      "nextReservation": {
-        "date": "2026-12-15",
-        "time": "14:30"
-      }
+      "nextReservation": null
     },
     {
       "name": "福司 なおみ",
@@ -4021,6 +4018,16 @@
       "lastVisitDate": "2026-06-01",
       "lastVisitMenu": "(ｸｰﾎﾟﾝ)【学割U24】学生カット",
       "nextReservation": null
+    },
+    {
+      "name": "野田頭海帆 様",
+      "fbTotalVisits": 0,
+      "lastVisitDate": null,
+      "lastVisitMenu": null,
+      "nextReservation": {
+        "date": "2026-12-22",
+        "time": "11:30"
+      }
     }
   ]
 }

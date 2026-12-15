@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:43:36.912Z",
+  "updatedAt": "2026-12-15T01:12:00.000Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
     {
@@ -1128,7 +1128,10 @@
       "visitsPastYear": 1,
       "lastVisitDate": "2026-10-29",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-15",
+        "time": "14:30"
+      }
     },
     {
       "name": "東條 香",

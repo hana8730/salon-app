@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T01:12:00.000Z",
+  "updatedAt": "2026-12-15T02:10:00.000Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
     {
@@ -717,7 +717,10 @@
       "visitsPastYear": 5,
       "lastVisitDate": "2026-11-18",
       "lastVisitMenu": "シルエットカット(ｸｰﾎﾟﾝ)【2.3回目の方必見】シルエットカット2200円",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2027-01-03",
+        "time": "13:00"
+      }
     },
     {
       "name": "一 朋子",

@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-15T02:10:00.000Z",
+  "updatedAt": "2026-12-15T05:12:00.000Z",
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
+    {
+      "name": "師水 佑実子",
+      "phone": "09093638243",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-12-14",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "荒木知美",
+      "phone": "08010063326",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-12-14",
+      "lastVisitMenu": "カット＋デジタルパーマ",
+      "nextReservation": null
+    },
     {
       "name": "松元里美",
       "phone": "09057347600",
@@ -741,18 +759,6 @@
       "nextReservation": null
     },
     {
-      "name": "師水 佑実子",
-      "phone": "09093638243",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
-      "lastVisitDate": "2026-11-18",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-14",
-        "time": "17:00"
-      }
-    },
-    {
       "name": "吉田 由美子",
       "phone": "",
       "totalVisits": 5,
@@ -1131,10 +1137,7 @@
       "visitsPastYear": 1,
       "lastVisitDate": "2026-10-29",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-15",
-        "time": "14:30"
-      }
+      "nextReservation": null
     },
     {
       "name": "東條 香",
@@ -1422,7 +1425,10 @@
       "visitsPastYear": 1,
       "lastVisitDate": "2026-10-21",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-23",
+        "time": "17:30"
+      }
     },
     {
       "name": "吉野 生枝",
@@ -1590,7 +1596,10 @@
       "visitsPastYear": 2,
       "lastVisitDate": "2026-10-15",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-29",
+        "time": "11:30"
+      }
     },
     {
       "name": "鷹尾 友璃恵",
@@ -3462,18 +3471,6 @@
       "nextReservation": null
     },
     {
-      "name": "荒木知美",
-      "phone": "08010063326",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-06-24",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-14",
-        "time": "17:30"
-      }
-    },
-    {
       "name": "下西 隆夫",
       "phone": "",
       "totalVisits": 1,
@@ -4039,7 +4036,8 @@
       "nextReservation": {
         "date": "2026-12-22",
         "time": "11:30"
-      }
+      },
+      "phone": "09038034735"
     }
   ]
 }

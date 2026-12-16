@@ -167,7 +167,8 @@
   .brandmark {
     font-size: 0.85rem;
     letter-spacing: 0.6em;
-    color: var(--gold);
+    color: #fffaf0;
+    text-shadow: 0 1px 3px rgba(58, 36, 10, 0.85), 0 0 8px rgba(40, 24, 6, 0.5);
     margin: 0 0 2.4rem;
   }
 
@@ -291,6 +292,14 @@
     font-size: 1.05rem;
     font-weight: 500;
     margin: 0 0 1.2rem;
+  }
+  .app-preview {
+    display: block;
+    width: min(280px, 72vw);
+    margin: 0.6rem auto 1.6rem;
+    border-radius: 16px;
+    border: 1px solid var(--card-border);
+    box-shadow: 0 16px 36px -16px rgba(0, 0, 0, 0.35);
   }
   .shopnotice .shop-note {
     display: inline-block;
@@ -608,23 +617,12 @@
 
 <div class="wave-divider" aria-hidden="true"></div>
 
-<section class="eligibility">
-  <div class="eligibility-box">
-    <span class="elig-title">応募できるのは</span>
-    <ul class="elig-list">
-      <li>・今年、<br />新規で<br />いらっしゃった方</li>
-      <li>・LINEから<br />アプリで<br />予約した方</li>
-    </ul>
-    <span class="elig-tail">です</span>
-  </div>
-</section>
-
 <section class="shopnotice">
   <span class="eyebrow" style="justify-content:center;">NEWS<br />ショップ開設</span>
   <h2 class="serif">LINE予約サイトに<br />「ショップ」が<br />できました</h2>
   <p>ドライヤーやイヤホン<br />ゴミ袋など<br />サロンで扱っている商品を<br />オンラインでそのまま<br />ご購入いただけるように<br />なりました</p>
   <p>ご予約のついでに<br />気になるものがあれば<br />覗いてみてください</p>
-  <p>今回のプレゼント商品<br />タブレット・ゴミ袋<br />シンク用ゴミネットも<br />すべてショップにあります</p>
+  <img class="app-preview" src="images/xmas-campaign-shop-app-preview.jpg" alt="予約アプリの「ショップ」タブ">
   <p>抽選に外れてしまっても<br />同じ商品を<br />そのままご購入いただけます</p>
   <a class="shop-button" href="https://hana8730.github.io/salon-app/shop.html" target="_blank" rel="noopener">
     ショップを見てみる

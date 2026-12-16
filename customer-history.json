@@ -3,6 +3,78 @@
   "source": "rsb_full_history_2026-06-01_to_2026-12-06",
   "customers": [
     {
+      "name": "大山 みやび",
+      "phone": "08031271712",
+      "totalVisits": 3,
+      "visitsPastYear": 3,
+      "lastVisitDate": "2026-12-15",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "長橋 朋美",
+      "phone": "08033040843",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
+      "lastVisitDate": "2026-12-15",
+      "lastVisitMenu": "カットカラー",
+      "nextReservation": null
+    },
+    {
+      "name": "宗はるみ",
+      "phone": "09060040017",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-12-15",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "飯沼力哉",
+      "phone": "09093270634",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-12-15",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "田中 ひとみ",
+      "phone": "08063664409",
+      "totalVisits": 1,
+      "visitsPastYear": 1,
+      "lastVisitDate": "2026-12-15",
+      "lastVisitMenu": "カット＋ブロー",
+      "nextReservation": null
+    },
+    {
+      "name": "森 志保",
+      "phone": "09040485144",
+      "totalVisits": 4,
+      "visitsPastYear": 4,
+      "lastVisitDate": "2026-12-15",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "釣賀 江梨子",
+      "phone": "09022808570",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-12-15",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
+      "name": "岡嶋 恭代",
+      "phone": "07012783446",
+      "totalVisits": 2,
+      "visitsPastYear": 2,
+      "lastVisitDate": "2026-12-15",
+      "lastVisitMenu": "シルエットカット",
+      "nextReservation": null
+    },
+    {
       "name": "師水 佑実子",
       "phone": "09093638243",
       "totalVisits": 2,
@@ -864,18 +936,6 @@
       "nextReservation": null
     },
     {
-      "name": "大山 みやび",
-      "phone": "08031271712",
-      "totalVisits": 3,
-      "visitsPastYear": 3,
-      "lastVisitDate": "2026-11-17",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-15",
-        "time": "13:30"
-      }
-    },
-    {
       "name": "越後谷 英里",
       "phone": "",
       "totalVisits": 1,
@@ -960,18 +1020,6 @@
       "nextReservation": null
     },
     {
-      "name": "長橋 朋美",
-      "phone": "08033040843",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
-      "lastVisitDate": "2026-11-03",
-      "lastVisitMenu": "-",
-      "nextReservation": {
-        "date": "2026-12-15",
-        "time": "12:00"
-      }
-    },
-    {
       "name": "小松 真美子",
       "phone": "",
       "totalVisits": 2,
@@ -1042,18 +1090,6 @@
       "lastVisitDate": "2026-11-03",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
-    },
-    {
-      "name": "宗はるみ",
-      "phone": "09060040017",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-11-03",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-15",
-        "time": "15:30"
-      }
     },
     {
       "name": "坂本 利恵",
@@ -1197,18 +1233,6 @@
       "nextReservation": null
     },
     {
-      "name": "飯沼力哉",
-      "phone": "09093270634",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-10-27",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-15",
-        "time": "19:00"
-      }
-    },
-    {
       "name": "大石浩代",
       "phone": "09055488646",
       "totalVisits": 2,
@@ -1272,7 +1296,10 @@
       "visitsPastYear": 3,
       "lastVisitDate": "2026-10-27",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-22",
+        "time": "13:30"
+      }
     },
     {
       "name": "ヤマウチ",
@@ -1380,7 +1407,10 @@
       "visitsPastYear": 2,
       "lastVisitDate": "2026-10-22",
       "lastVisitMenu": "シルエットカット",
-      "nextReservation": null
+      "nextReservation": {
+        "date": "2026-12-17",
+        "time": "17:30"
+      }
     },
     {
       "name": "鷹野敦子",
@@ -1623,18 +1653,6 @@
       }
     },
     {
-      "name": "田中 ひとみ",
-      "phone": "08063664409",
-      "totalVisits": 1,
-      "visitsPastYear": 1,
-      "lastVisitDate": "2026-10-14",
-      "lastVisitMenu": "(ｸｰﾎﾟﾝ)【超人気！】レディースシルエットカット",
-      "nextReservation": {
-        "date": "2026-12-15",
-        "time": "17:00"
-      }
-    },
-    {
       "name": "ノジマ",
       "phone": "",
       "totalVisits": 1,
@@ -1642,18 +1660,6 @@
       "lastVisitDate": "2026-10-14",
       "lastVisitMenu": "-",
       "nextReservation": null
-    },
-    {
-      "name": "森 志保",
-      "phone": "09040485144",
-      "totalVisits": 4,
-      "visitsPastYear": 4,
-      "lastVisitDate": "2026-10-14",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-15",
-        "time": "15:00"
-      }
     },
     {
       "name": "正冨 良枝",
@@ -1830,18 +1836,6 @@
       "nextReservation": null
     },
     {
-      "name": "釣賀 江梨子",
-      "phone": "09022808570",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
-      "lastVisitDate": "2026-10-06",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-15",
-        "time": "17:30"
-      }
-    },
-    {
       "name": "下田 信雄",
       "phone": "08048744225",
       "totalVisits": 1,
@@ -1963,18 +1957,6 @@
       "lastVisitDate": "2026-10-05",
       "lastVisitMenu": "シルエットカット",
       "nextReservation": null
-    },
-    {
-      "name": "岡嶋 恭代",
-      "phone": "07012783446",
-      "totalVisits": 2,
-      "visitsPastYear": 2,
-      "lastVisitDate": "2026-10-05",
-      "lastVisitMenu": "シルエットカット",
-      "nextReservation": {
-        "date": "2026-12-15",
-        "time": "14:00"
-      }
     },
     {
       "name": "福原 千佳",

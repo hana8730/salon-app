@@ -1,0 +1,702 @@
+<title>美容室 Isis ― 年末年始・クリスマスのおしらせ</title>
+<style>
+  :root {
+    --ink-900: #14100c;
+    --ink-700: #241b14;
+    --mist: #f3efe7;
+    --pine: #3b5c48;
+    --gold: #c9a361;
+    --ember: #a3433b;
+
+    --bg: var(--ink-900);
+    --bg-panel: #211810;
+    --bg-panel-2: #1a130d;
+    --text: var(--mist);
+    --text-dim: #cfc3b0;
+    --rule: rgba(243, 239, 231, 0.14);
+    --card-bg: rgba(243, 239, 231, 0.05);
+    --card-border: rgba(201, 163, 97, 0.35);
+
+    /* hero / cta always render on a fixed warm night background,
+       independent of light/dark theme, so their text stays fixed too */
+    --night-ink: #f3efe7;
+    --night-dim: #cfc3b0;
+  }
+
+  :root[data-theme="light"] {
+    --bg: var(--mist);
+    --bg-panel: #ece4d6;
+    --bg-panel-2: #e3d9c7;
+    --text: var(--ink-900);
+    --text-dim: #5a4c3c;
+    --rule: rgba(20, 16, 12, 0.14);
+    --card-bg: rgba(20, 16, 12, 0.04);
+    --card-border: rgba(201, 163, 97, 0.55);
+  }
+
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) {
+      --bg: var(--mist);
+      --bg-panel: #ece4d6;
+      --bg-panel-2: #e3d9c7;
+      --text: var(--ink-900);
+      --text-dim: #5a4c3c;
+      --rule: rgba(20, 16, 12, 0.14);
+      --card-bg: rgba(20, 16, 12, 0.04);
+      --card-border: rgba(201, 163, 97, 0.55);
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    font-size: 21px;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic Medium", "Yu Gothic", "Noto Sans JP", sans-serif;
+    line-height: 1.9;
+    letter-spacing: 0.02em;
+    transition: background 0.4s ease, color 0.4s ease;
+  }
+
+  .serif {
+    font-family: "Hiragino Mincho ProN", "YuMincho", "Yu Mincho", "Noto Serif JP", serif;
+  }
+
+  .eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.34em;
+    color: var(--gold);
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6em;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 1.6em;
+    height: 1px;
+    background: var(--gold);
+    display: inline-block;
+  }
+
+  section { position: relative; }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background: radial-gradient(ellipse 80% 60% at 50% 18%, #3b2416 0%, var(--ink-900) 60%);
+    overflow: hidden;
+    padding: 6rem 1.5rem 4rem;
+  }
+  .hero canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.9;
+  }
+
+  .ornament {
+    position: absolute;
+    top: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(32vw, 300px);
+    height: min(32vw, 300px);
+    border-radius: 50%;
+    background: radial-gradient(circle at 38% 34%, #fdf3de 0%, var(--gold) 45%, #7a5a28 100%);
+    box-shadow: 0 0 120px 20px rgba(201, 163, 97, 0.3);
+    opacity: 0.9;
+  }
+  .ornament::after {
+    content: "";
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 14px;
+    height: 14px;
+    border: 3px solid var(--gold);
+    border-radius: 4px;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 40rem;
+  }
+
+  .vertical-tag {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    position: absolute;
+    right: 2.2rem;
+    top: 10%;
+    font-size: 0.95rem;
+    letter-spacing: 0.5em;
+    color: var(--gold);
+    opacity: 0.8;
+  }
+  @media (max-width: 640px) {
+    .vertical-tag { right: 0.8rem; font-size: 0.8rem; }
+  }
+
+  .brandmark {
+    font-size: 0.85rem;
+    letter-spacing: 0.6em;
+    color: var(--gold);
+    margin: 0 0 2.4rem;
+  }
+
+  h1.hero-title {
+    color: var(--night-ink);
+    font-size: clamp(2.1rem, 5.4vw, 3.4rem);
+    font-weight: 500;
+    margin: 0 0 1.4rem;
+    letter-spacing: 0.06em;
+    text-wrap: balance;
+  }
+
+  .hero-anniv {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    border: 1px solid var(--card-border);
+    border-radius: 999px;
+    padding: 0.4em 1.2em;
+    margin: 0 0 1.6rem;
+  }
+
+  .hero-sub {
+    color: var(--night-dim);
+    font-size: 1rem;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  .scroll-cue {
+    position: absolute;
+    bottom: 2.4rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    color: var(--night-dim);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .scroll-cue span.line {
+    width: 1px;
+    height: 34px;
+    background: linear-gradient(var(--gold), transparent);
+    animation: drip 2.2s ease-in-out infinite;
+  }
+  @keyframes drip {
+    0%, 100% { opacity: 0.2; }
+    50% { opacity: 1; }
+  }
+
+  /* ---------- WAVE DIVIDER ---------- */
+  .wave-divider {
+    height: 46px;
+    background-image: radial-gradient(circle at 50% 120%, transparent 24%, var(--pine) 25%, var(--pine) 28%, transparent 29%);
+    background-size: 46px 46px;
+    background-position: 0 0;
+    opacity: 0.5;
+  }
+
+  /* ---------- SHOP BANNER ---------- */
+  .shopnotice {
+    max-width: 40rem;
+    margin: 5rem auto 0;
+    padding: 0 1.5rem;
+    text-align: center;
+  }
+  .shopnotice h2 {
+    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    font-weight: 500;
+    margin: 0.6rem 0 0.9rem;
+    letter-spacing: 0.03em;
+  }
+  .shopnotice p {
+    color: var(--text-dim);
+    font-size: 0.98rem;
+    margin: 0 0 1.8rem;
+  }
+  .shop-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6em;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    color: var(--text);
+    text-decoration: none;
+    padding: 0.85em 2em;
+    border-radius: 999px;
+    letter-spacing: 0.06em;
+    font-size: 0.92rem;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+  }
+  .shop-button:hover {
+    transform: translateY(-2px);
+    border-color: var(--gold);
+  }
+
+  /* ---------- NOTICE PANELS ---------- */
+  .notices {
+    padding: 4.5rem 1.5rem 3rem;
+    max-width: 68rem;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6.5rem;
+  }
+
+  .notice {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    max-width: 34rem;
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+  }
+  .notice.is-visible { opacity: 1; transform: translateY(0); }
+
+  .notice:nth-child(odd) { margin-right: auto; }
+  .notice:nth-child(even) { margin-left: auto; text-align: right; }
+  .notice:nth-child(even) .eyebrow { flex-direction: row-reverse; }
+  .notice:nth-child(even) .eyebrow::before { order: 1; }
+  .notice:nth-child(even) .gift-row { flex-direction: row-reverse; }
+
+  .notice h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 500;
+    margin: 0.6rem 0 0.9rem;
+    letter-spacing: 0.03em;
+  }
+
+  .notice p {
+    color: var(--text-dim);
+    font-size: 0.98rem;
+    margin: 0;
+  }
+
+  .notice .tag-limited {
+    display: inline-block;
+    margin-top: 1.1rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    color: var(--gold);
+    border: 1px solid var(--card-border);
+    padding: 0.5em 1.1em;
+    border-radius: 999px;
+    line-height: 1.6;
+  }
+
+  .gift-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  /* character gift image */
+  .gift-photo {
+    width: min(260px, 60vw);
+    height: auto;
+    display: block;
+    border-radius: 18px;
+    box-shadow: 0 16px 36px -14px rgba(0, 0, 0, 0.55);
+    animation: bob 6s ease-in-out infinite;
+  }
+
+  /* product photo */
+  .product-photo {
+    width: min(170px, 38vw);
+    height: auto;
+    display: block;
+    border-radius: 16px;
+    border: 1px solid var(--card-border);
+    box-shadow: 0 14px 30px -14px rgba(0, 0, 0, 0.5), 0 0 0 6px var(--card-bg);
+    object-fit: cover;
+  }
+
+  @keyframes bob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gift-photo, .scroll-cue span.line { animation: none; }
+  }
+
+  /* ---------- ENTRY BOX ---------- */
+  .entry {
+    max-width: 34rem;
+    margin: 0 auto 6.5rem;
+    padding: 0 1.5rem;
+  }
+  .entry-box {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    padding: 2.2rem 1.8rem;
+    text-align: center;
+  }
+  .entry-box h2 {
+    font-size: clamp(1.4rem, 3vw, 1.8rem);
+    font-weight: 500;
+    margin: 0.6rem 0 1.3rem;
+  }
+  .entry-box p {
+    color: var(--text-dim);
+    margin: 0 0 1.4rem;
+  }
+  .entry-list {
+    list-style: none;
+    margin: 0 0 1.6rem;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    text-align: left;
+    max-width: 22rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .entry-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.8em;
+    font-size: 0.98rem;
+  }
+  .entry-num {
+    flex: none;
+    width: 1.8em;
+    height: 1.8em;
+    border-radius: 50%;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+  }
+  .entry-meta {
+    border-top: 1px solid var(--rule);
+    margin-top: 1.4rem;
+    padding-top: 1.4rem;
+    font-size: 0.85rem;
+    color: var(--gold);
+    line-height: 2;
+  }
+
+  /* ---------- OWNER MESSAGE ---------- */
+  .owner {
+    max-width: 34rem;
+    margin: 0 auto 6rem;
+    padding: 0 1.5rem;
+  }
+  .owner-eyebrow {
+    display: block;
+    text-align: center;
+    margin-bottom: 1.6rem;
+  }
+  .owner-box {
+    border-left: 2px solid var(--gold);
+    padding: 0.2rem 0 0.2rem 1.4rem;
+  }
+  .owner-box p {
+    color: var(--text-dim);
+    margin: 0 0 1.2rem;
+  }
+  .owner-box .signature {
+    display: block;
+    margin-top: 1.6rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+  }
+
+  /* ---------- CTA ---------- */
+  .cta {
+    position: relative;
+    background: radial-gradient(ellipse 70% 70% at 50% 40%, #33201a 0%, var(--ink-900) 70%);
+    padding: 7rem 1.5rem;
+    text-align: center;
+    overflow: hidden;
+  }
+  .cta canvas {
+    position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.7;
+  }
+  .cta-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 34rem;
+    margin: 0 auto;
+  }
+  .cta h2 {
+    color: var(--night-ink);
+    font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+    font-weight: 500;
+    margin: 1rem 0 1rem;
+    text-wrap: balance;
+  }
+  .cta p { color: var(--night-dim); margin: 0 0 2.2rem; }
+  .cta-note {
+    color: var(--night-dim);
+    font-size: 0.78rem;
+    margin: 1.4rem 0 0;
+    opacity: 0.8;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    padding: 3rem 1.5rem 3.5rem;
+    text-align: center;
+    border-top: 1px solid var(--rule);
+    background: var(--bg);
+  }
+  footer .fbrand {
+    font-family: "Hiragino Mincho ProN", "YuMincho", serif;
+    letter-spacing: 0.3em;
+    font-size: 0.9rem;
+    color: var(--gold);
+    margin-bottom: 0.6rem;
+  }
+  footer .fmeta {
+    font-size: 0.78rem;
+    color: var(--text-dim);
+    letter-spacing: 0.06em;
+  }
+
+  .theme-toggle {
+    position: fixed;
+    top: 1.1rem;
+    right: 1.1rem;
+    z-index: 10;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    color: var(--text);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 0.95rem;
+    backdrop-filter: blur(6px);
+  }
+</style>
+
+<button class="theme-toggle" id="themeToggle" aria-label="テーマ切り替え" title="テーマ切り替え">◐</button>
+
+<section class="hero">
+  <canvas id="snowHero"></canvas>
+  <div class="ornament" aria-hidden="true"></div>
+  <div class="vertical-tag">年末年始のおくりもの</div>
+  <div class="hero-content">
+    <p class="brandmark serif">I&nbsp;&nbsp;S&nbsp;&nbsp;I&nbsp;&nbsp;S</p>
+    <h1 class="hero-title serif">今年も、<br />ありがとうございました。</h1>
+    <p class="hero-anniv">Isis 2周年記念 ｜ クリスマス・年末年始キャンペーン</p>
+    <p class="hero-sub">今年LINEからご予約くださった皆さまに限り、<br />感謝を込めてプレゼントをご用意しました。</p>
+  </div>
+  <div class="scroll-cue"><span class="line"></span>SCROLL</div>
+</section>
+
+<div class="wave-divider" aria-hidden="true"></div>
+
+<section class="shopnotice">
+  <span class="eyebrow" style="justify-content:center;">NEWS ―― ショップ開設</span>
+  <h2 class="serif">LINE予約サイトに、<br />「ショップ」ができました。</h2>
+  <p>ドライヤーやイヤホン、ゴミ袋など、サロンで扱っている商品をオンラインでそのままご購入いただけるようになりました。気になるものがあれば、ぜひ覗いてみてください。</p>
+  <a class="shop-button" href="https://hana8730.github.io/salon-app/shop.html" target="_blank" rel="noopener">
+    ショップを見てみる
+  </a>
+</section>
+
+<section class="notices">
+
+  <article class="notice" id="gift1">
+    <span class="eyebrow">GIFT 01 ―― 贈り物</span>
+    <h2 class="serif">抽選で1名様に、<br />Androidタブレットを。</h2>
+    <div class="gift-row">
+      <img class="gift-photo" src="images/xmas-campaign-tablet-gift-horeru.jpg" alt="惚れてしまうやろ！">
+      <img class="product-photo" src="images/xmas-campaign-tablet-product.jpg" alt="Androidタブレット 商品写真">
+    </div>
+    <p>動画も、ネットも、ゲームも、これ1台で。今年一年のご愛顧に感謝して、抽選で1名様にAndroidタブレットをプレゼントします。</p>
+    <span class="tag-limited">LINEで「1」と返信 ―― 抽選1名様</span>
+  </article>
+
+  <article class="notice" id="gift2">
+    <span class="eyebrow">GIFT 02 ―― 贈り物</span>
+    <h2 class="serif">今年、新規ご来店・<br />LINEご予約の方限定。<br />45Lゴミ袋100枚を。</h2>
+    <div class="gift-row">
+      <img class="gift-photo" src="images/xmas-campaign-garbagebag-gift-1year.jpg" alt="1年持ってしまうやろ！">
+      <img class="product-photo" src="images/shop-garbagebag-product.jpg" alt="45リットルゴミ袋 100枚入り 商品写真">
+    </div>
+    <p>練馬区なら、燃えるゴミの日は週2回。<br />週2回 ×4週 ×12ヶ月 ＝ 96枚。<br />100枚あれば、ほぼ1年分です。</p>
+    <span class="tag-limited">LINEで「2」と返信 ―― 抽選5名様</span>
+  </article>
+
+  <article class="notice" id="gift3">
+    <span class="eyebrow">GIFT 03 ―― 贈り物</span>
+    <h2 class="serif">主夫の私は絶対欲しい。<br />シンク用ゴミネット<br />250個を。</h2>
+    <div class="gift-row">
+      <img class="gift-photo" src="images/xmas-campaign-sinknet-gift-2years.jpg" alt="2年持ってしまうやろ！">
+      <img class="product-photo" src="images/xmas-campaign-sinknet-product.jpg" alt="シンク用ゴミネット 商品写真">
+    </div>
+    <p>3日に1回交換するとして、250個 ×3日 ＝ 750日。<br />なんと、約2年分です。</p>
+    <span class="tag-limited">LINEで「3」と返信 ―― 抽選5名様</span>
+  </article>
+
+</section>
+
+<section class="entry">
+  <div class="entry-box">
+    <span class="eyebrow" style="justify-content:center;">HOW TO ―― 応募方法</span>
+    <h2 class="serif">欲しい商品の番号を、<br />このLINEに返信してください。</h2>
+    <ul class="entry-list">
+      <li><span class="entry-num">1</span>Androidタブレット</li>
+      <li><span class="entry-num">2</span>45Lゴミ袋 100枚</li>
+      <li><span class="entry-num">3</span>シンク用ゴミネット 250個</li>
+    </ul>
+    <p style="margin:0;">複数欲しいものがあれば、番号を並べて送っていただいて大丈夫です。</p>
+    <div class="entry-meta">
+      応募期限：12月26日まで<br />
+      当選発表：当選された方にのみ、LINEにて個別にご連絡いたします
+    </div>
+  </div>
+</section>
+
+<section class="owner">
+  <span class="eyebrow owner-eyebrow" style="justify-content:center;">FROM OWNER ―― 店主より</span>
+  <div class="owner-box">
+    <p>ちょっとここで近況報告を。実は1月の上旬、上海に戻っておりまして、今まさに息子の大学受験の真っ最中です（笑）。4月になったら、主夫業も少しだけ楽になるかもしれません。</p>
+    <p>最近「予約が取りづらい」というお声を、ちらほら頂いております。今は間借りでの営業のため、ご不便をおかけしており申し訳ございません。実は2027年、思い切って自分のお店を持とうかなと考え中です。</p>
+    <p>もし「ここの物件いいよ」という情報がありましたら、ぜひこっそり教えてください😊</p>
+    <p>今年も一年、本当にありがとうございました。来年もどうぞよろしくお願いいたします。</p>
+    <span class="signature">― 店主より</span>
+  </div>
+</section>
+
+<section class="cta">
+  <canvas id="snowCta"></canvas>
+  <div class="cta-inner">
+    <span class="eyebrow" style="justify-content:center;">TRY IT ―― 体験する</span>
+    <h2 class="serif">予約も、お買い物も、<br />ひとつの場所で。</h2>
+    <p>来年の空き状況の確認も、商品のご購入も、オンラインで完結します。</p>
+    <a class="shop-button" href="https://hana8730.github.io/salon-app/customer.html" target="_blank" rel="noopener">
+      予約システムを見てみる
+    </a>
+    <p class="cta-note">ご質問などがある場合は、直接LINEにてお問い合わせください。</p>
+  </div>
+</section>
+
+<footer>
+  <p class="fbrand">美容室 Isis</p>
+  <p class="fmeta">東京都練馬区</p>
+</footer>
+
+<script>
+  // theme toggle
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById('themeToggle');
+    function apply(mode) {
+      if (mode) root.setAttribute('data-theme', mode);
+      else root.removeAttribute('data-theme');
+    }
+    var current = null;
+    btn.addEventListener('click', function () {
+      if (current === 'dark') { current = 'light'; }
+      else if (current === 'light') { current = null; }
+      else { current = 'dark'; }
+      apply(current);
+    });
+  })();
+
+  // scroll reveal
+  (function () {
+    var items = document.querySelectorAll('.notice');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('is-visible'); });
+      return;
+    }
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+    items.forEach(function (el) { obs.observe(el); });
+  })();
+
+  // falling snow canvas
+  (function () {
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function makeField(canvasId, count) {
+      var canvas = document.getElementById(canvasId);
+      if (!canvas) return;
+      var ctx = canvas.getContext('2d');
+      var w, h, flakes;
+
+      function resize() {
+        w = canvas.width = canvas.offsetWidth * devicePixelRatio;
+        h = canvas.height = canvas.offsetHeight * devicePixelRatio;
+      }
+      function seed() {
+        flakes = [];
+        for (var i = 0; i < count; i++) {
+          flakes.push({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            r: (Math.random() * 1.6 + 0.5) * devicePixelRatio,
+            drift: Math.random() * 0.6 - 0.3,
+            speed: (0.25 + Math.random() * 0.45) * devicePixelRatio,
+            phase: Math.random() * Math.PI * 2
+          });
+        }
+      }
+      resize();
+      seed();
+      window.addEventListener('resize', function () { resize(); seed(); });
+
+      function draw(t) {
+        ctx.clearRect(0, 0, w, h);
+        flakes.forEach(function (s) {
+          s.y += reduced ? 0 : s.speed;
+          s.x += reduced ? 0 : Math.sin(t * 0.0006 + s.phase) * s.drift;
+          if (s.y > h) { s.y = -10; s.x = Math.random() * w; }
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(243, 239, 231, 0.75)';
+          ctx.fill();
+        });
+        if (!reduced) requestAnimationFrame(draw);
+      }
+      requestAnimationFrame(draw);
+    }
+    makeField('snowHero', 90);
+    makeField('snowCta', 55);
+  })();
+</script>

@@ -10,6 +10,7 @@
     --gold: #c9a361;
     --gold-ink: #d8b273;
     --ember: #a3433b;
+    --alert: #ff6b5e;
 
     --bg: var(--ink-900);
     --bg-panel: #211810;
@@ -33,6 +34,7 @@
     --text: var(--ink-900);
     --text-dim: #5a4c3c;
     --gold-ink: #8a6a2e;
+    --alert: #b91c1c;
     --rule: rgba(20, 16, 12, 0.14);
     --card-bg: rgba(20, 16, 12, 0.04);
     --card-border: rgba(201, 163, 97, 0.55);
@@ -46,6 +48,7 @@
       --text: var(--ink-900);
       --text-dim: #5a4c3c;
       --gold-ink: #8a6a2e;
+      --alert: #b91c1c;
       --rule: rgba(20, 16, 12, 0.14);
       --card-bg: rgba(20, 16, 12, 0.04);
       --card-border: rgba(201, 163, 97, 0.55);
@@ -227,6 +230,47 @@
     background-size: 46px 46px;
     background-position: 0 0;
     opacity: 0.5;
+  }
+
+  /* ---------- ELIGIBILITY NOTICE ---------- */
+  .eligibility {
+    max-width: 30rem;
+    margin: 3.5rem auto 0;
+    padding: 0 1.5rem;
+  }
+  .eligibility-box {
+    border: 2px solid var(--alert);
+    border-radius: 18px;
+    background: rgba(185, 28, 28, 0.09);
+    padding: 1.7rem 1.4rem;
+    text-align: center;
+  }
+  .elig-title {
+    display: block;
+    color: var(--alert);
+    font-weight: 800;
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+  }
+  .elig-list {
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+  .elig-list li {
+    color: var(--alert);
+    font-weight: 800;
+    font-size: 1.15rem;
+    line-height: 1.8;
+  }
+  .elig-tail {
+    display: block;
+    color: var(--alert);
+    font-weight: 800;
+    font-size: 1.15rem;
   }
 
   /* ---------- SHOP BANNER ---------- */
@@ -552,13 +596,23 @@
     <p class="brandmark serif">I&nbsp;&nbsp;S&nbsp;&nbsp;I&nbsp;&nbsp;S</p>
     <h1 class="hero-title serif">今年も、<br />ありがとう<br />ございました</h1>
     <p class="hero-anniv">Isis 2周年記念<br />クリスマス・<br />年末年始キャンペーン</p>
-    <p class="hero-sub">今年LINEから<br />ご予約くださった<br />皆さまに限り</p>
     <p class="hero-sub">感謝を込めて<br />プレゼントを<br />ご用意しました</p>
   </div>
   <div class="scroll-cue"><span class="line"></span>SCROLL</div>
 </section>
 
 <div class="wave-divider" aria-hidden="true"></div>
+
+<section class="eligibility">
+  <div class="eligibility-box">
+    <span class="elig-title">応募できるのは</span>
+    <ul class="elig-list">
+      <li>・今年、<br />新規で<br />いらっしゃった方</li>
+      <li>・LINEから<br />アプリで<br />予約した方</li>
+    </ul>
+    <span class="elig-tail">です</span>
+  </div>
+</section>
 
 <section class="shopnotice">
   <span class="eyebrow" style="justify-content:center;">NEWS ―― ショップ開設</span>
@@ -635,6 +689,17 @@
     <span class="tag-limited">LINEで「4」と返信<br />抽選2名様</span>
   </article>
 
+</section>
+
+<section class="eligibility" style="margin-top:0;">
+  <div class="eligibility-box">
+    <span class="elig-title">応募できるのは</span>
+    <ul class="elig-list">
+      <li>・今年、<br />新規で<br />いらっしゃった方</li>
+      <li>・LINEから<br />アプリで<br />予約した方</li>
+    </ul>
+    <span class="elig-tail">です</span>
+  </div>
 </section>
 
 <section class="entry">

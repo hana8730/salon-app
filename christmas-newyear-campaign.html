@@ -1,3 +1,5 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>美容室 Isis ― 年末年始・クリスマスのおしらせ</title>
 <style>
   :root {
@@ -6,6 +8,7 @@
     --mist: #f3efe7;
     --pine: #3b5c48;
     --gold: #c9a361;
+    --gold-ink: #d8b273;
     --ember: #a3433b;
 
     --bg: var(--ink-900);
@@ -29,6 +32,7 @@
     --bg-panel-2: #e3d9c7;
     --text: var(--ink-900);
     --text-dim: #5a4c3c;
+    --gold-ink: #8a6a2e;
     --rule: rgba(20, 16, 12, 0.14);
     --card-bg: rgba(20, 16, 12, 0.04);
     --card-border: rgba(201, 163, 97, 0.55);
@@ -41,6 +45,7 @@
       --bg-panel-2: #e3d9c7;
       --text: var(--ink-900);
       --text-dim: #5a4c3c;
+      --gold-ink: #8a6a2e;
       --rule: rgba(20, 16, 12, 0.14);
       --card-bg: rgba(20, 16, 12, 0.04);
       --card-border: rgba(201, 163, 97, 0.55);
@@ -73,10 +78,10 @@
   }
 
   .eyebrow {
-    font-size: 0.72rem;
-    letter-spacing: 0.34em;
-    color: var(--gold);
-    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+    color: var(--gold-ink);
+    font-weight: 700;
     display: inline-flex;
     align-items: center;
     gap: 0.6em;
@@ -84,8 +89,8 @@
   .eyebrow::before {
     content: "";
     width: 1.6em;
-    height: 1px;
-    background: var(--gold);
+    height: 2px;
+    background: var(--gold-ink);
     display: inline-block;
   }
 
@@ -237,22 +242,37 @@
     letter-spacing: 0.03em;
   }
   .shopnotice p {
-    color: var(--text-dim);
-    font-size: 0.98rem;
-    margin: 0 0 1.8rem;
+    color: var(--text);
+    font-size: 1.05rem;
+    font-weight: 500;
+    margin: 0 0 1.2rem;
+  }
+  .shopnotice .shop-note {
+    display: inline-block;
+    text-align: left;
+    color: var(--gold-ink);
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 1.9;
+    border-top: 1px solid var(--rule);
+    padding-top: 1.2rem;
+    margin: 0.6rem 0 2rem;
   }
   .shop-button {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 0.6em;
     background: var(--card-bg);
     border: 1px solid var(--card-border);
     color: var(--text);
     text-decoration: none;
-    padding: 0.85em 2em;
+    padding: 0.95em 2.1em;
+    min-height: 48px;
     border-radius: 999px;
-    letter-spacing: 0.06em;
-    font-size: 0.92rem;
+    letter-spacing: 0.04em;
+    font-size: 1.05rem;
+    font-weight: 700;
     transition: transform 0.25s ease, border-color 0.25s ease;
   }
   .shop-button:hover {
@@ -295,19 +315,21 @@
   }
 
   .notice p {
-    color: var(--text-dim);
-    font-size: 0.98rem;
+    color: var(--text);
+    font-size: 1.05rem;
+    font-weight: 500;
     margin: 0;
   }
 
   .notice .tag-limited {
     display: inline-block;
     margin-top: 1.1rem;
-    font-size: 0.78rem;
-    letter-spacing: 0.04em;
-    color: var(--gold);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: var(--gold-ink);
     border: 1px solid var(--card-border);
-    padding: 0.5em 1.1em;
+    padding: 0.55em 1.2em;
     border-radius: 999px;
     line-height: 1.6;
   }
@@ -317,6 +339,10 @@
     align-items: flex-end;
     gap: 1rem;
     flex-wrap: wrap;
+  }
+
+  .gift-shop-link p {
+    margin: 0 0 0.9rem;
   }
 
   /* character gift image */
@@ -368,7 +394,9 @@
     margin: 0.6rem 0 1.3rem;
   }
   .entry-box p {
-    color: var(--text-dim);
+    color: var(--text);
+    font-size: 1.05rem;
+    font-weight: 500;
     margin: 0 0 1.4rem;
   }
   .entry-list {
@@ -387,27 +415,30 @@
     display: flex;
     align-items: baseline;
     gap: 0.8em;
-    font-size: 0.98rem;
+    font-size: 1.05rem;
+    font-weight: 500;
   }
   .entry-num {
     flex: none;
-    width: 1.8em;
-    height: 1.8em;
+    width: 2em;
+    height: 2em;
     border-radius: 50%;
-    border: 1px solid var(--gold);
-    color: var(--gold);
+    border: 2px solid var(--gold-ink);
+    color: var(--gold-ink);
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-size: 0.85rem;
+    font-size: 0.95rem;
+    font-weight: 700;
   }
   .entry-meta {
     border-top: 1px solid var(--rule);
     margin-top: 1.4rem;
     padding-top: 1.4rem;
-    font-size: 0.85rem;
-    color: var(--gold);
-    line-height: 2;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--gold-ink);
+    line-height: 1.9;
   }
 
   /* ---------- OWNER MESSAGE ---------- */
@@ -426,8 +457,11 @@
     padding: 0.2rem 0 0.2rem 1.4rem;
   }
   .owner-box p {
-    color: var(--text-dim);
-    margin: 0 0 1.2rem;
+    color: var(--text);
+    font-size: 1.08rem;
+    font-weight: 500;
+    line-height: 2.05;
+    margin: 0 0 1.8rem;
   }
   .owner-box .signature {
     display: block;
@@ -464,9 +498,9 @@
   .cta p { color: var(--night-dim); margin: 0 0 2.2rem; }
   .cta-note {
     color: var(--night-dim);
-    font-size: 0.78rem;
+    font-size: 0.95rem;
+    font-weight: 500;
     margin: 1.4rem 0 0;
-    opacity: 0.8;
   }
 
   /* ---------- FOOTER ---------- */
@@ -484,7 +518,8 @@
     margin-bottom: 0.6rem;
   }
   footer .fmeta {
-    font-size: 0.78rem;
+    font-size: 0.9rem;
+    font-weight: 500;
     color: var(--text-dim);
     letter-spacing: 0.06em;
   }
@@ -526,10 +561,12 @@
 <section class="shopnotice">
   <span class="eyebrow" style="justify-content:center;">NEWS ―― ショップ開設</span>
   <h2 class="serif">LINE予約サイトに、<br />「ショップ」ができました。</h2>
-  <p>ドライヤーやイヤホン、ゴミ袋など、サロンで扱っている商品をオンラインでそのままご購入いただけるようになりました。気になるものがあれば、ぜひ覗いてみてください。</p>
+  <p>ドライヤーやイヤホン、ゴミ袋など、サロンで扱っている商品をオンラインでそのままご購入いただけるようになりました。ご予約のついでに、気になるものがあれば覗いてみてください。</p>
+  <p>今回のプレゼント商品（タブレット・ゴミ袋・シンク用ゴミネット）も、すべてショップに並んでいます。抽選に外れてしまっても、同じ商品をそのままご購入いただけます。</p>
   <a class="shop-button" href="https://hana8730.github.io/salon-app/shop.html" target="_blank" rel="noopener">
     ショップを見てみる
   </a>
+  <p class="shop-note">お受け取りは店頭のみ、お支払いは現金のみとなります。</p>
 </section>
 
 <section class="notices">
@@ -543,6 +580,10 @@
     </div>
     <p>動画も、ネットも、ゲームも、これ1台で。今年一年のご愛顧に感謝して、抽選で1名様にAndroidタブレットをプレゼントします。</p>
     <span class="tag-limited">LINEで「1」と返信 ―― 抽選1名様</span>
+    <div class="gift-shop-link">
+      <p>この商品はショップのページにもあります。</p>
+      <a class="shop-button" href="https://hana8730.github.io/salon-app/shop.html" target="_blank" rel="noopener">ショップで見る</a>
+    </div>
   </article>
 
   <article class="notice" id="gift2">
@@ -554,6 +595,10 @@
     </div>
     <p>練馬区なら、燃えるゴミの日は週2回。<br />週2回 ×4週 ×12ヶ月 ＝ 96枚。<br />100枚あれば、ほぼ1年分です。</p>
     <span class="tag-limited">LINEで「2」と返信 ―― 抽選5名様</span>
+    <div class="gift-shop-link">
+      <p>この商品はショップのページにもあります。</p>
+      <a class="shop-button" href="https://hana8730.github.io/salon-app/shop.html" target="_blank" rel="noopener">ショップで見る</a>
+    </div>
   </article>
 
   <article class="notice" id="gift3">
@@ -565,6 +610,10 @@
     </div>
     <p>3日に1回交換するとして、250個 ×3日 ＝ 750日。<br />なんと、約2年分です。</p>
     <span class="tag-limited">LINEで「3」と返信 ―― 抽選5名様</span>
+    <div class="gift-shop-link">
+      <p>この商品はショップのページにもあります。</p>
+      <a class="shop-button" href="https://hana8730.github.io/salon-app/shop.html" target="_blank" rel="noopener">ショップで見る</a>
+    </div>
   </article>
 
 </section>

@@ -1,5 +1,5 @@
 {
-  "syncTime": "2026-12-30T04:45:00.000Z",
+  "syncTime": "2026-12-30T05:05:00.000Z",
   "reservations": [
     {"date":"2026-12-30","time":"17:30","customerName":"新村 沙知 様","reservationNo":"BG24295018","stylist":"ハナ","menu":"【超人気！】レディースシルエットカット","duration":30,"source":"salonboard"},
     {"date":"2026-12-30","time":"18:00","customerName":"ミカ 様","reservationNo":"YH82497275","stylist":"ハナ","menu":"","duration":90,"source":"salonboard"},
@@ -9,7 +9,6 @@
     {"date":"2027-01-02","time":"10:00","customerName":"近藤 美華 様","reservationNo":"BG29658831","stylist":"ハナ","menu":"シルエットカット","duration":90,"source":"salonboard"},
     {"date":"2027-01-02","time":"11:30","customerName":"師水 佑実子 様","reservationNo":"YH99412526","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2027-01-02","time":"12:30","customerName":"伊藤 恭子 様","reservationNo":"BG26341603","stylist":"ハナ","menu":"【超人気！】レディースシルエットカット","duration":30,"source":"salonboard"},
-    {"date":"2027-01-02","time":"13:30","customerName":"近藤美華 様","reservationNo":"YH93380964","stylist":"ハナ","menu":"シルエットカット","duration":90,"source":"salonboard"},
     {"date":"2027-01-02","time":"15:00","customerName":"笹木 由美子 様","reservationNo":"YH98079596","stylist":"ハナ","menu":"シルエットカット","duration":30,"source":"salonboard"},
     {"date":"2027-01-02","time":"15:30","customerName":"原口 未来子 様","reservationNo":"BG29466095","stylist":"ハナ","menu":"【人気No.2】シルエットカット＋ブローアレンジ 3300円→2100円","duration":30,"source":"salonboard"},
     {"date":"2027-01-02","time":"16:30","customerName":"赤津 未来 様","reservationNo":"YH98727812","stylist":"ハナ","menu":"シルエットカット","duration":90,"source":"salonboard"},

@@ -295,6 +295,47 @@
     border-color: var(--gold);
   }
 
+  .date-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .date-piece {
+    position: relative;
+    flex: 1;
+  }
+
+  .date-piece-year { flex: 1.3; }
+
+  .date-piece input {
+    width: 100%;
+    background: var(--navy);
+    border: 1px solid rgba(214,184,117,0.3);
+    color: var(--ivory);
+    border-radius: 9px;
+    padding: 13px 34px 13px 14px;
+    font-size: 1.05rem;
+    font-family: inherit;
+    letter-spacing: 0.04em;
+    text-align: right;
+  }
+
+  .date-piece input:focus {
+    outline: none;
+    border-color: var(--gold);
+  }
+
+  .date-unit {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.82rem;
+    color: var(--silver);
+    pointer-events: none;
+  }
+
   .field-unknown {
     display: flex;
     align-items: center;
@@ -615,9 +656,22 @@
     <form class="form-card" id="birthForm" autocomplete="off">
 
       <div class="field">
-        <label class="field-label" for="birthDate">生年月日<span class="field-required">必須</span></label>
-        <p class="field-why">生まれた日を占術の計算に使います。</p>
-        <input type="date" id="birthDate" name="birthDate" required>
+        <label class="field-label">生年月日<span class="field-required">必須</span></label>
+        <p class="field-why">生まれた日を占術の計算に使います。数字を直接入力してください。</p>
+        <div class="date-row">
+          <div class="date-piece date-piece-year">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" id="birthYear" name="birthYear" placeholder="1964">
+            <span class="date-unit">年</span>
+          </div>
+          <div class="date-piece">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="2" id="birthMonth" name="birthMonth" placeholder="10">
+            <span class="date-unit">月</span>
+          </div>
+          <div class="date-piece">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="2" id="birthDay" name="birthDay" placeholder="23">
+            <span class="date-unit">日</span>
+          </div>
+        </div>
         <p class="field-error" id="err-birthDate">生年月日を入力してください</p>
       </div>
 
@@ -958,7 +1012,9 @@
     e.preventDefault();
   });
 
-  var dateEl = document.getElementById('birthDate');
+  var yearEl = document.getElementById('birthYear');
+  var monthEl = document.getElementById('birthMonth');
+  var dayEl = document.getElementById('birthDay');
   var timeEl = document.getElementById('birthTime');
   var timeUnknownEl = document.getElementById('timeUnknown');
   var placeEl = document.getElementById('birthPlace');
@@ -973,16 +1029,43 @@
   var errPlace = document.getElementById('err-birthPlace');
   var errGender = document.getElementById('err-gender');
 
-  function formatDateJa(isoStr) {
-    if (!isoStr) return '';
-    var parts = isoStr.split('-');
-    if (parts.length !== 3) return isoStr;
-    return parts[0] + '年' + parseInt(parts[1], 10) + '月' + parseInt(parts[2], 10) + '日';
+  function sanitizeDigits(el, maxLen) {
+    var cleaned = el.value.replace(/[^0-9]/g, '').slice(0, maxLen);
+    if (cleaned !== el.value) el.value = cleaned;
+    return cleaned;
+  }
+
+  // 年／月／日を直接数字入力するための解析。年は4桁ピッカーを探す手間をなくすため、
+  // ネイティブの<input type="date">ではなく3つの数字欄に分けている。
+  function parseBirthDate() {
+    var y = yearEl.value.trim();
+    var m = monthEl.value.trim();
+    var d = dayEl.value.trim();
+    if (!y || !m || !d) return { complete: false, valid: false };
+
+    var yi = parseInt(y, 10);
+    var mi = parseInt(m, 10);
+    var di = parseInt(d, 10);
+    var nowYear = new Date().getFullYear();
+
+    if (y.length !== 4 || yi < 1900 || yi > nowYear) return { complete: true, valid: false };
+    if (mi < 1 || mi > 12) return { complete: true, valid: false };
+    if (di < 1 || di > 31) return { complete: true, valid: false };
+
+    var dt = new Date(yi, mi - 1, di);
+    var ok = dt.getFullYear() === yi && dt.getMonth() === mi - 1 && dt.getDate() === di;
+    if (!ok) return { complete: true, valid: false };
+
+    return { complete: true, valid: true, year: yi, month: mi, day: di };
+  }
+
+  function formatDateJa(birth) {
+    return birth.year + '年' + birth.month + '月' + birth.day + '日';
   }
 
   function currentValues() {
     return {
-      date: dateEl.value,
+      birth: parseBirthDate(),
       time: timeEl.value,
       timeUnknown: timeUnknownEl.checked,
       place: placeEl.value.trim(),
@@ -993,7 +1076,7 @@
   function buildPrompt(v) {
     var timeText = v.timeUnknown ? '不明' : (v.time || '不明');
     return TEMPLATE
-      .replace('{{生年月日}}', formatDateJa(v.date))
+      .replace('{{生年月日}}', formatDateJa(v.birth))
       .replace('{{出生時刻}}', timeText)
       .replace('{{出生地}}', v.place)
       .replace('{{性別}}', v.gender);
@@ -1003,17 +1086,34 @@
     var v = currentValues();
     var missing = [];
 
-    if (!v.date) missing.push('生年月日');
+    if (!v.birth.complete) {
+      missing.push('生年月日');
+      errDate.textContent = '生年月日を入力してください';
+      errDate.classList.add('show');
+    } else if (!v.birth.valid) {
+      errDate.textContent = '生年月日を正しく入力してください（月は1〜12、日は1〜31）';
+      errDate.classList.add('show');
+    } else {
+      errDate.classList.remove('show');
+    }
+
     if (!v.place) missing.push('出生地');
     if (!v.gender) missing.push('性別');
 
-    errDate.classList.toggle('show', !v.date);
     errPlace.classList.toggle('show', !v.place);
     errGender.classList.toggle('show', !v.gender);
 
-    if (missing.length > 0) {
+    var blocked = missing.length > 0 || !v.birth.valid;
+
+    if (blocked) {
       statusEl.classList.remove('ready');
-      statusEl.innerHTML = '<span class="missing">' + missing.join('・') + '</span> の入力が必要です。';
+      if (v.birth.complete && !v.birth.valid && missing.length === 0) {
+        statusEl.innerHTML = '<span class="missing">生年月日</span> を正しく入力してください。';
+      } else {
+        var parts = missing.slice();
+        if (v.birth.complete && !v.birth.valid && parts.indexOf('生年月日') === -1) parts.unshift('生年月日（確認）');
+        statusEl.innerHTML = '<span class="missing">' + parts.join('・') + '</span> の入力が必要です。';
+      }
       boxEl.value = '';
       copyBtn.disabled = true;
       return;
@@ -1025,13 +1125,28 @@
     copyBtn.disabled = false;
   }
 
+  yearEl.addEventListener('input', function () {
+    sanitizeDigits(yearEl, 4);
+    if (yearEl.value.length === 4) monthEl.focus();
+    update();
+  });
+  monthEl.addEventListener('input', function () {
+    sanitizeDigits(monthEl, 2);
+    if (monthEl.value.length === 2) dayEl.focus();
+    update();
+  });
+  dayEl.addEventListener('input', function () {
+    sanitizeDigits(dayEl, 2);
+    update();
+  });
+
   timeUnknownEl.addEventListener('change', function () {
     timeEl.disabled = timeUnknownEl.checked;
     if (timeUnknownEl.checked) timeEl.value = '';
     update();
   });
 
-  [dateEl, timeEl, placeEl, genderEl].forEach(function (el) {
+  [timeEl, placeEl, genderEl].forEach(function (el) {
     el.addEventListener('input', update);
     el.addEventListener('change', update);
   });
